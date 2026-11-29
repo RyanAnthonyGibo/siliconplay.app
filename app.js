@@ -69,7 +69,7 @@ GNU GPL version 2.
 
 <a href="privacy.html">Privacy</a> · <a href="mailto:${CONTACT_EMAIL}">Contact</a>`},
  terminal:{t:'Terminal — zsh',w:540,h:300,cls:'term',html:`<span class="p">~ %</span> siliconplay --version
-SiliconPlay 1.1.3
+SiliconPlay 1.1.4
   guest      Android 16 (arm64)
   hypervisor Apple Hypervisor.framework
   graphics   Vulkan → Metal (safe math)
@@ -111,12 +111,15 @@ const fmt=new Intl.DateTimeFormat(loc,{weekday:'short',hour:'numeric',minute:'2-
 function tick(){const d=new Date();$('#clock').textContent=fmt.format(d);$('#pclock').textContent=pf.format(d).replace(/\s?[AP]M/i,'')}
 tick();setInterval(tick,15000);
 /* menus */
-function closeMenus(){$$('.menu').forEach(m=>{m.classList.remove('open');m.firstElementChild.setAttribute('aria-expanded','false')})}
+function pinScroll(){const desk=$('#desk');if(desk)desk.scrollTop=desk.scrollLeft=0;if(window.scrollY||document.documentElement.scrollTop||document.body.scrollTop)window.scrollTo(0,0)}
+function placeDrop(btn,drop){const r=btn.getBoundingClientRect(),w=Math.max(drop.offsetWidth||220,220);let left=r.left;if(left+w>innerWidth-8)left=Math.max(8,innerWidth-8-w);drop.style.top=Math.round(r.bottom+4)+'px';drop.style.left=Math.round(Math.max(8,left))+'px'}
+function closeMenus(){const d=$('.drop-floating');if(d&&d._menu){d.classList.remove('drop-floating');d.style.top=d.style.left='';d._menu.appendChild(d)} $$('.menu').forEach(m=>{m.classList.remove('open');m.firstElementChild.setAttribute('aria-expanded','false')});pinScroll()}
 $$('.menu>button').forEach(b=>{
- b.addEventListener('click',e=>{e.stopPropagation();const m=b.parentElement,was=m.classList.contains('open');closeMenus();if(!was){m.classList.add('open');b.setAttribute('aria-expanded','true');const f=$('a',m);f&&f.focus({preventScroll:true})}});
+ b.addEventListener('click',e=>{e.stopPropagation();const m=b.parentElement,was=m.classList.contains('open');closeMenus();if(!was){m.classList.add('open');b.setAttribute('aria-expanded','true');const d=$('.drop',m);d._menu=m;document.body.appendChild(d);d.classList.add('drop-floating');placeDrop(b,d);const f=$('a',d);if(f)f.focus({preventScroll:true});pinScroll();requestAnimationFrame(()=>{placeDrop(b,d);pinScroll()})}});
  b.addEventListener('mouseenter',()=>{if($('.menu.open')&&!b.parentElement.classList.contains('open'))b.click()});
 });
-document.addEventListener('click',e=>{if(!e.target.closest('.menu'))closeMenus()});
+addEventListener('resize',()=>{const d=$('.drop-floating');if(d&&d._menu)placeDrop($('button',d._menu),d)});
+document.addEventListener('click',e=>{if(!e.target.closest('.menu, .drop'))closeMenus()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenus();closeSheet()}});
 /* windows */
 let z=10,n=0;const wins=$('#wins'),open={};
