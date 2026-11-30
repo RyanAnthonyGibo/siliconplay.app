@@ -1,10 +1,10 @@
 {
   "ads": [
     {
-      "id": "siliconplay-1-1-4-update",
+      "id": "siliconplay-1-1-5-update",
       "imageURL": "https://siliconplay.app/assets/icon-512.png",
-      "title": "SiliconPlay was updated to 1.1.4 🙌🏻",
-      "subtitle": "Download the new version: choose 16 to 256 GB of storage for each instance.",
+      "title": "SiliconPlay was updated to 1.1.5 🙌🏻",
+      "subtitle": "Download the new version: controls fixed after closing the window, plus .xapk install.",
       "clickURL": "https://siliconplay.app/whats-new/",
       "weight": 12
     },
