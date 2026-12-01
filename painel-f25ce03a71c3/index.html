@@ -45,7 +45,7 @@ svg{width:100%;height:120px;display:block}
 </header>
 
 <div class="grid">
-  <div class="card"><h2>Downloads no GitHub</h2><div class="big" id="dlTotal">–</div><div class="mu">todas as versões, desde o lançamento (não muda com o período)</div><div class="delta" id="dlDelta"></div></div>
+  <div class="card"><h2>Downloads no GitHub</h2><div class="big" id="dlTotal">–</div><div class="mu">todas as versões, desde o lançamento (total real, não cai e não muda com o período)</div><div class="delta" id="dlDelta"></div></div>
   <div class="card"><h2>Visitas</h2><div class="big" id="visits">–</div><div class="mu" id="visitsSub"></div></div>
   <div class="card"><h2>Visualizações de página</h2><div class="big" id="views">–</div><div class="mu" id="viewsSub"></div></div>
   <div class="card"><h2>Cliques em Baixar no site</h2><div class="big" id="dlClicks">–</div><div class="mu" id="dlClicksSub">aberturas da página /download/ no período</div></div>
@@ -68,7 +68,7 @@ svg{width:100%;height:120px;display:block}
 <b>Downloads no GitHub</b>: total real de downloads dos arquivos das versões (inclui links diretos), sempre desde o lançamento.
 <b>Visualizações</b>: cada página carregada. <b>Visitas</b>: entradas no site vindas de fora (outro site ou link direto); navegar entre páginas do site conta como visualização, não como nova visita.
 <b>Cliques em Baixar</b>: aberturas da página /download/.
-Visitas, visualizações e cliques vêm do Cloudflare Web Analytics, que só vê navegadores sem bloqueador de anúncios. Os três períodos são somados a partir dos mesmos blocos de 24 h, então "desde o início" ≥ "7 dias" ≥ "24 h" e cada tabela soma o total do cartão.</div>
+Visitas, visualizações e cliques vêm do Cloudflare Web Analytics, que só vê navegadores sem bloqueador de anúncios. O Cloudflare só guarda contagens exatas dos últimos cerca de 8 dias; depois disso os números viram estimativas por amostragem (em geral múltiplos de 10) e podem oscilar ou cair. Por isso o painel grava o total de cada dia completo enquanto ele ainda é exato, e o acumulado de "desde o início" não diminui. Os períodos de 7 dias e 24 h usam só a janela recente, ainda exata. Cada tabela soma o total do cartão.</div>
 </main>
 <script>
 (function(){
@@ -143,7 +143,7 @@ function renderCf(){
   hs.forEach(function(x,i){var h=Math.max(1,110*x.visits/mx);s+='<rect x="'+(i*w+1)+'" y="'+(118-h)+'" width="'+Math.max(1,w-2)+'" height="'+h+'" fill="var(--ac)" rx="2"><title>'+tl(x.k)+": "+x.visits+" visitas</title></rect>"});
   $("chart").innerHTML=s;
   $("chartLbl").textContent=hs.length?("de "+tl(hs[0].k)+" até "+tl(hs[hs.length-1].k)+" · pico "+fmt.format(mx)+(daily?" visitas/dia":" visitas/h")):"";
-  $("cfNote").textContent=r.sampled?"Obs.: algumas horas da noite do lançamento (26/10) foram guardadas pelo Cloudflare por amostragem, então esses poucos números são estimativas.":"";
+  $("cfNote").textContent=r.sampled?"Obs.: o Cloudflare só guarda contagens exatas dos últimos cerca de 8 dias; os dias mais antigos entram como estimativa já gravada no painel, para o total desde o início não cair.":"";
 }
 function refresh(){
   if(busy)return;busy=true;$("btn").disabled=true;$("btn").textContent="Atualizando…";
