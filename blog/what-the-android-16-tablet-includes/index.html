@@ -2,7 +2,7 @@
 <html lang="en-US"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>What the Android 16 tablet in SiliconPlay includes, and what it does not | SiliconPlay</title>
-<meta name="description" content="The default panel, Play versus the APIs image, no shared Mac folder, and the package formats this version will not install.">
+<meta name="description" content="The default panel, Play versus the APIs image, no shared Mac folder, and what version 1.1.5 installs.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://siliconplay.app/blog/what-the-android-16-tablet-includes/">
 <link rel="alternate" hreflang="en-US" href="https://siliconplay.app/blog/what-the-android-16-tablet-includes/">
@@ -11,7 +11,7 @@
 <meta property="og:site_name" content="SiliconPlay">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="What the Android 16 tablet in SiliconPlay includes, and what it does not">
-<meta property="og:description" content="The default panel, Play versus the APIs image, no shared Mac folder, and the package formats this version will not install.">
+<meta property="og:description" content="The default panel, Play versus the APIs image, no shared Mac folder, and what version 1.1.5 installs.">
 <meta property="og:url" content="https://siliconplay.app/blog/what-the-android-16-tablet-includes/">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://siliconplay.app/assets/og.png">
@@ -23,7 +23,7 @@
 <meta property="article:author" content="Ryan Gibo">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="What the Android 16 tablet in SiliconPlay includes, and what it does not">
-<meta name="twitter:description" content="The default panel, Play versus the APIs image, no shared Mac folder, and the package formats this version will not install.">
+<meta name="twitter:description" content="The default panel, Play versus the APIs image, no shared Mac folder, and what version 1.1.5 installs.">
 <meta name="twitter:image" content="https://siliconplay.app/assets/og.png">
 <meta name="twitter:image:alt" content="SiliconPlay app icon and the words Free Android emulator for Apple Silicon Macs">
 <link rel="alternate" type="application/rss+xml" title="SiliconPlay Blog" href="https://siliconplay.app/blog/feed.xml">
@@ -35,7 +35,7 @@
     "BlogPosting"
   ],
   "headline": "What the Android 16 tablet in SiliconPlay includes, and what it does not",
-  "description": "The default panel, Play versus the APIs image, no shared Mac folder, and the package formats this version will not install.",
+  "description": "The default panel, Play versus the APIs image, no shared Mac folder, and what version 1.1.5 installs.",
   "datePublished": "2026-11-12",
   "dateModified": "2026-11-12",
   "inLanguage": "en-US",
@@ -89,7 +89,6 @@
 }
 </script>
 <meta name="google-adsense-account" content="ca-pub-8721719872183277">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8721719872183277" crossorigin="anonymous"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -138,6 +137,8 @@
   <div class="doc-bar"><p class="doc-nav"><a href="/"><img src="/assets/favicon-32.png" width="16" height="16" alt="SiliconPlay icon"> SiliconPlay</a> · <a href="/blog/">Blog</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms/">Terms</a></p></div>
   <article>
     <h1>What the Android 16 tablet in SiliconPlay includes, and what it does not</h1>
+<p class="xapk-note">Updated 16 December 2026. SiliconPlay 1.1.5 installs .xapk and .apks files in one step: drop the file on the window or use Install APK. It copies OBB data with the app. A sentence below that still says those formats are refused describes version 1.0.0.</p>
+
     <p class="byline">By <a href="/about/">Ryan Gibo</a> · Updated <time datetime="2026-11-12">12 November 2026</time></p>
 <p>The thing SiliconPlay boots is a specific Android 16 tablet, not “Android” in the abstract and not a copy of your phone. Version 1.0.0 creates it with a short list of defaults. This page is that list, plus the absences that cause most of the surprised mail: no Play on the rooted image, no shared Mac folder, no split-APK installer, no second graphics API hiding in a menu.</p>
 <p><a href="/">SiliconPlay</a> is a Mac app I wrote around the official Android ARM64 emulator. The graphics translation libraries are rewritten for compatibility and frame rate. Vulkan is drawn by Metal, and shaders compile in safe math mode so foliage renders correctly. The app runs on Apple silicon from M1 through M6, including Pro, Max, and Ultra. It is not compatible with Intel Macs. I have tested it on macOS Tahoe and macOS 27 Golden Gate. The tablet does not become a different product on a different chip in that list.</p>
@@ -162,7 +163,7 @@
 <h2>What is not in the guest</h2>
 <ul>
 <li>A live mount of a Mac folder. Finder is not a window onto <code>/sdcard</code>. Copy files with adb to <code>/sdcard/SiliconPlay</code>, or install a single APK with Cmd+I.</li>
-<li>A split-APK or XAPK installer. One APK file is the unit this version installs. An archive with several splits stops at the door on every chip.</li>
+<li>Version 1.1.5 installs .xapk and .apks on every supported chip.</li>
 <li>A translator for a package that shipped no ARM64 library. The guest is ARM64. Most current apps include that library. Older ones sometimes do not, and they will not start.</li>
 <li>Your phone’s apps, accounts, or saves. Sign in again. Cloud save is the game’s feature, not mine.</li>
 <li>A kernel extension or a background service on the Mac. Quit the app and the app is gone. The SDK folder remains because it is the download, not a driver.</li>
@@ -206,7 +207,7 @@
 <p><code>~/Library/Application Support/SiliconPlay</code> for the app’s own files. The SDK folder is the one you chose. Both are explained in <a href="/blog/disk-space-sdk-folder-and-uninstall/">disk space and uninstall</a>.</p>
 
 <p class="more">The setup narrative is <a href="/blog/first-run-android-16-on-mac/">the first run</a>. The install rules are <a href="/blog/install-apk-with-command-i/">Cmd+I and adb</a>.</p>
-  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script></aside>
+  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>
   </article>
   <footer>
     <p>SiliconPlay is not affiliated with Apple Inc. or Google LLC. Android is a trademark of Google LLC. Mac, macOS and Metal are trademarks of Apple Inc.</p>
@@ -214,4 +215,5 @@
   </footer>
 </main>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74ebf9abc28f487282469b38ed706bb4"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/consent.js" defer></script>
 </body></html>

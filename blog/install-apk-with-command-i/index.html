@@ -2,7 +2,7 @@
 <html lang="en-US"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Install an APK on a Mac with Command-I</title>
-<meta name="description" content="Install an APK in SiliconPlay with Command-I, a file drop, or adb, and see which packages this version will not install.">
+<meta name="description" content="Install an APK in SiliconPlay with Command-I, a file drop, or adb. Version 1.1.5 also installs .xapk and .apks from the window.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://siliconplay.app/blog/install-apk-with-command-i/">
 <link rel="alternate" hreflang="en-US" href="https://siliconplay.app/blog/install-apk-with-command-i/">
@@ -11,7 +11,7 @@
 <meta property="og:site_name" content="SiliconPlay">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Install an APK on a Mac with Command-I">
-<meta property="og:description" content="Install an APK in SiliconPlay with Command-I, a file drop, or adb, and see which packages this version will not install.">
+<meta property="og:description" content="Install an APK in SiliconPlay with Command-I, a file drop, or adb. Version 1.1.5 also installs .xapk and .apks from the window.">
 <meta property="og:url" content="https://siliconplay.app/blog/install-apk-with-command-i/">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://siliconplay.app/assets/og.png">
@@ -23,7 +23,7 @@
 <meta property="article:author" content="Ryan Gibo">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Install an APK on a Mac with Command-I">
-<meta name="twitter:description" content="Install an APK in SiliconPlay with Command-I, a file drop, or adb, and see which packages this version will not install.">
+<meta name="twitter:description" content="Install an APK in SiliconPlay with Command-I, a file drop, or adb. Version 1.1.5 also installs .xapk and .apks from the window.">
 <meta name="twitter:image" content="https://siliconplay.app/assets/og.png">
 <meta name="twitter:image:alt" content="SiliconPlay app icon and the words Free Android emulator for Apple Silicon Macs">
 <link rel="alternate" type="application/rss+xml" title="SiliconPlay Blog" href="https://siliconplay.app/blog/feed.xml">
@@ -32,7 +32,7 @@
   "@context": "https://schema.org",
   "@type": ["Article", "BlogPosting"],
   "headline": "Install an APK on SiliconPlay: Command-I, drag and drop, and adb",
-  "description": "Install an APK in SiliconPlay with Command-I, a file drop, or adb, and see which packages this version will not install.",
+  "description": "Install an APK in SiliconPlay with Command-I, a file drop, or adb. Version 1.1.5 also installs .xapk and .apks from the window.",
   "datePublished": "2026-11-03",
   "dateModified": "2026-11-03",
   "inLanguage": "en-US",
@@ -64,15 +64,16 @@
 }
 </script>
 <meta name="google-adsense-account" content="ca-pub-8721719872183277">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8721719872183277" crossorigin="anonymous"></script>
 </head><body class="docpage">
 <div class="wall" aria-hidden="true"></div>
 <main class="doc article">
   <div class="doc-bar"><p class="doc-nav"><a href="/"><img src="/assets/favicon-32.png" width="16" height="16" alt="SiliconPlay icon"> SiliconPlay</a> · <a href="/blog/">Blog</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms/">Terms</a></p></div>
   <article>
     <h1>Install an APK on SiliconPlay: Command-I, drag and drop, and adb</h1>
+<p class="xapk-note">Updated 16 December 2026. SiliconPlay 1.1.5 installs .xapk and .apks files in one step: drop the file on the window or use Install APK. It copies OBB data with the app. A sentence below that still says those formats are refused describes version 1.0.0.</p>
+
     <p class="byline">By Ryan Gibo · <time datetime="2026-11-03">3 November 2026</time></p>
-<p>Most of the time you will install from Google Play. When you have a file instead, <a href="/">SiliconPlay</a> gives you three ways onto the Android 16 tablet, and one hard stop. This page is those three ways, the order they have to happen in, and the packages version 1.0.0 will not install no matter which way you try.</p>
+<p>Most of the time you will install from Google Play. When you have a file instead, <a href="/">SiliconPlay</a> gives you three ways onto the Android 16 tablet. This page is those three ways and the order they have to happen in. Version 1.1.5 also installs an .xapk or .apks file from the window.</p>
 
     <h2>The instance has to be running</h2>
     <p>Start the tablet before you install. The main window’s Start button is that step when Pro Mode is off. Create New Instance is how you make another one. An install sent at a stopped instance has nowhere to go. I keep saying this because it is the failure that looks like a broken file and is not one.</p>
@@ -87,8 +88,8 @@
     </ol>
     <p>Command-key shortcuts stay with macOS. They are not typed into the game. Command-I is one of those. You do not have to click the Android image first, and you do not have to be in Game keys. If a text field inside Android is focused, leave it alone and press Command-I anyway. The import is a Mac command, not a character the game receives.</p>
 
-    <h2>What this version will not install</h2>
-    <p>Split APKs and XAPK archives are not installed by this version. A bundle that is only those formats will not go on, whether you drop it, press Command-I, or point adb at it. If the only file you have is an <code>.xapk</code>, or a set of split APKs, this build will not assemble them for you. I am not going to describe a manual unzip-and-install recipe I have not shipped. Get a single <code>.apk</code>, or install the app from the Play Store on the Play image.</p>
+    <h2>What version 1.1.5 installs besides a single APK</h2>
+    <p>Version 1.1.5 installs an .xapk or .apks file when you drop it on the window or choose Install APK, and it copies the OBB data. A loose directory of splits, with no .xapk or .apks wrapper, is still not that file. A single <code>.apk</code> still installs with Command-I, and a store title still installs from Play.</p>
     <p>An APK with no ARM64 build will not run even if the install appears to start. The tablet is ARM64 Android 16, running on the Mac’s ARM cores through Apple’s Hypervisor framework. There is no second architecture hiding behind it. Most current apps include an ARM64 build. Older packages sometimes do not. That case is written up in <a href="/blog/apks-that-do-not-install-or-open/">APKs that do not install or open</a>.</p>
 
     <h2>adb, without pretending the disk is shared</h2>
@@ -104,7 +105,7 @@
     <h2>When the install does nothing</h2>
     <ul>
       <li>Confirm the instance is started. Stopped is the usual reason.</li>
-      <li>Confirm the file ends in <code>.apk</code> and is a single package, not an XAPK and not a split set.</li>
+      <li>A single <code>.apk</code> uses Command-I. An <code>.xapk</code> or <code>.apks</code> file uses a drop or Install APK. A loose folder of splits is neither.</li>
       <li>Confirm you are on the tablet you think you are on, if you have created more than one instance.</li>
       <li>If adb cannot see a device, you are not talking to the platform-tools that belong to the SDK folder SiliconPlay is using. Starting the instance again is the first check, not a new USB cable. There is no phone plugged in.</li>
       <li>If the package installs and immediately cannot run a library, suspect a missing ARM64 build before you suspect Metal.</li>
@@ -131,7 +132,7 @@
 
     <p><a class="cta" href="/download/">Download SiliconPlay for Mac</a></p>
     <p class="more">More from the blog: <a href="/blog/apks-that-do-not-install-or-open/">why an APK does not install or open</a>, <a href="/blog/first-run-android-16-on-mac/">the first run on Android 16</a>, and <a href="/blog/test-a-build-without-android-studio/">testing a build without Android Studio</a>. Or go back to the <a href="/">SiliconPlay homepage</a>.</p>
-  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script></aside>
+  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>
   </article>
   <footer>
     <p>SiliconPlay is not affiliated with Apple Inc. or Google LLC. Android is a trademark of Google LLC. Mac, macOS and Metal are trademarks of Apple Inc.</p>
@@ -139,4 +140,5 @@
   </footer>
 </main>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74ebf9abc28f487282469b38ed706bb4"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/consent.js" defer></script>
 </body></html>

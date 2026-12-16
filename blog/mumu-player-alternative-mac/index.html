@@ -98,7 +98,6 @@
 }
 </script>
 <meta name="google-adsense-account" content="ca-pub-8721719872183277">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8721719872183277" crossorigin="anonymous"></script>
 </head><body class="docpage">
 <div class="wall" aria-hidden="true"></div>
 <main class="doc article">
@@ -136,20 +135,21 @@
       <li>Open it and let first run accept the Android SDK license. It downloads command-line tools, the Apple silicon emulator, platform-tools, and the Play arm64 image, unless you point at an SDK that already has emulator, adb, and sdkmanager.</li>
       <li>If the app stops on a missing JDK, install the one it names. The message points at <code>brew install openjdk@17</code> because <code>/usr/bin/java</code> is a stub. Run the package step again.</li>
       <li>The tablet that appears is Android 16, 1920×1080, 320 dpi, landscape, auto-rotate off. Open Play Store on that home screen and sign in. The password stays in Android. SiliconPlay does not receive it.</li>
-      <li>For a file, start the instance, then press Command-I, or drop the <code>.apk</code>. adb copies go to <code>/sdcard/SiliconPlay</code>. Split APKs and XAPK archives are not installed by this version. The image does not mount a host folder as a live disk.</li>
+      <li>For a file, start the instance, then press Command-I, or drop the <code>.apk</code>. adb copies go to <code>/sdcard/SiliconPlay</code>. Version 1.1.5 installs an .xapk or .apks file when you drop it on the window or choose Install APK, and it copies the OBB data. The image does not mount a host folder as a live disk.</li>
     </ol>
     <p>An app with no ARM64 build will not run. Most current apps include one. Root is optional, off by default, and it is a different tablet: the Google APIs image, downloaded the first time you create it, without Play Store. Do not turn it on to “see if MuMu’s game runs faster.” It is not a speed switch. The only speed numbers I have published are from a MacBook Pro with M3 Max: up to 60 fps in a demanding 3D game, render resolution up to 2560×1440, 7–43 ms key-to-game. Results vary by game, Mac, and settings. There is no MuMu comparison inside those numbers.</p>
 
     <h2>Keys, because both apps will be judged on the first fight</h2>
     <p>Direct touch is the default until you accept a preset or apply one. MMORPG (WASD) is the generic layout: WASD or arrows to move, J held to attack, 1 through 6 for skills, Space to jump, F to interact, M for the map, B for the bag, right mouse to look. Gamepad X, Y, the right shoulder, and the right trigger sit on skills 1, 2, 4, and 6. Gamepad B sits on jump. The pad presses the same chips as the keys.</p>
     <p>F12 or Command-K toggles Typing and Game keys. Command-Shift-G shows or hides the overlay. F10 is direct touch for a menu. Shift-Escape releases a stuck finger. Escape leaves fullscreen, and outside fullscreen it is Android Back while the display is focused. Command-I stays the install shortcut, and it stays a Mac command even while a text field is focused. Edit layout by dragging a button, clicking it to rebind, and dragging the gold dot to resize. Done saves. Positions are fractions of the picture, so check them again after you change the window size.</p>
-    <p>Some games ship a community preset, matched by package, including examples such as Minecraft, Genshin Impact, Roblox, Call of Duty Mobile, and Clash of Clans. The offer waits until you accept it. A MuMu preset file is not a SiliconPlay keymap. A file has to be valid JSON in the format this app accepts, or it is rejected.</p>
+    <p>Some games ship a community preset, matched by package, for some packages the app recognizes. The offer waits until you accept it. A MuMu preset file is not a SiliconPlay keymap. A file has to be valid JSON in the format this app accepts, or it is rejected.</p>
 
     <h2>A fair way to decide</h2>
     <p>Play the same scene in both, on the same Mac, and lower the game’s own graphics one step if either one stutters. Then decide. I build SiliconPlay alone, so a specific note helps more than a star rating. The chip, the macOS version, and the game are the useful three. Reach me from the <a href="/contact/">contact page</a>. If the picture is the part you want to understand first, read <a href="/blog/vulkan-metal-and-safe-math-shaders/">how Metal is used</a>. If the install is the part that failed, read <a href="/blog/install-apk-with-command-i/">Command-I and adb</a>.</p>
 
     <p class="more">More from the blog: <a href="/blog/vulkan-metal-and-safe-math-shaders/">Vulkan, Metal, and safe-math shaders</a>, <a href="/blog/which-macs-run-siliconplay/">which Macs run SiliconPlay</a>, and <a href="/blog/free-android-emulator-mac-m1-m5-comparison/">SiliconPlay compared with other Mac emulators</a>. Or go back to the <a href="/">SiliconPlay homepage</a>.</p>
-  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script></aside>
+  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>
+  <p class="games-note">SiliconPlay does not distribute these games and does not link to unofficial copies. A preset is only a keyboard layout. Install a game from Google Play when you are allowed to use that account. Game names belong to their owners.</p>
   </article>
   <footer>
     <p>SiliconPlay is not affiliated with Apple Inc. or Google LLC. Android is a trademark of Google LLC. Mac, macOS and Metal are trademarks of Apple Inc. MuMu Player is a trademark of its owner. SiliconPlay is not affiliated with MuMu Player.</p>
@@ -158,4 +158,5 @@
 </footer>
 </main>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74ebf9abc28f487282469b38ed706bb4"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/consent.js" defer></script>
 </body></html>

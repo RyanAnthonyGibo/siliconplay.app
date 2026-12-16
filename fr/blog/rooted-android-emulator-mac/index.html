@@ -183,13 +183,14 @@
 <script>try{const t=localStorage.getItem('sp-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="/style.css">
 <meta name="google-adsense-account" content="ca-pub-8721719872183277">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8721719872183277" crossorigin="anonymous"></script>
 </head><body class="docpage">
 <div class="wall" aria-hidden="true"></div>
 <main class="doc article">
   <div class="doc-bar"><p class="doc-nav"><a href="/fr/"><img src="/assets/favicon-32.png" width="16" height="16" alt="Icône SiliconPlay"> SiliconPlay</a> · <a href="/fr/blog/">Blog</a> · <a href="/about/">À propos</a> · <a href="/contact/">Contact</a> · <a href="/privacy.html">Confidentialité</a> · <a href="/terms/">Terms</a></p><label class="langswitch"><span class="vh">Langue</span><select aria-label="Langue" onchange="if(this.value)location.href=this.value"><option value="/blog/rooted-android-emulator-mac/">English</option><option value="/pt-br/blog/rooted-android-emulator-mac/">Português</option><option value="/es-mx/blog/rooted-android-emulator-mac/">Español (MX)</option><option value="/es-es/blog/rooted-android-emulator-mac/">Español (ES)</option><option value="/fr/blog/rooted-android-emulator-mac/" selected>Français</option><option value="/de/blog/rooted-android-emulator-mac/">Deutsch</option><option value="/it/blog/rooted-android-emulator-mac/">Italiano</option><option value="/nl/blog/rooted-android-emulator-mac/">Nederlands</option><option value="/pl/blog/rooted-android-emulator-mac/">Polski</option><option value="/ru/blog/rooted-android-emulator-mac/">Русский</option><option value="/uk/blog/rooted-android-emulator-mac/">Українська</option><option value="/tr/blog/rooted-android-emulator-mac/">Türkçe</option><option value="/ar/blog/rooted-android-emulator-mac/">العربية</option><option value="/hi/blog/rooted-android-emulator-mac/">हिन्दी</option><option value="/id/blog/rooted-android-emulator-mac/">Indonesia</option><option value="/th/blog/rooted-android-emulator-mac/">ไทย</option><option value="/vi/blog/rooted-android-emulator-mac/">Tiếng Việt</option><option value="/ja/blog/rooted-android-emulator-mac/">日本語</option><option value="/ko/blog/rooted-android-emulator-mac/">한국어</option><option value="/zh-hans/blog/rooted-android-emulator-mac/">简体中文</option><option value="/zh-hant/blog/rooted-android-emulator-mac/">繁體中文</option></select></label></div>
   <article>
     <h1>Un émulateur Android rooté pour développer sur un Mac Apple Silicon</h1>
+<p class="xapk-note">Mise à jour du 16 décembre 2026 : SiliconPlay 1.1.5 installe les fichiers .xapk et .apks en une étape (glisser le fichier, ou Installer l’APK) et copie les données OBB. Une phrase plus ancienne de cette page qui dit le contraire décrit la version 1.0.0.</p>
+
     <p class="byline">Par Ryan Gibo · <time datetime="2026-10-27">27 octobre 2026</time></p>
     <p>Si tu veux juste voir si un APK démarre, ouvrir un IDE complet, c'est beaucoup de cérémonie. <a href="/fr/">SiliconPlay</a> est un émulateur Android pour Mac : une petite app devant une vraie tablette Android, ARM64, Android 16, sur Apple Silicon. C'est moi, Ryan, qui l'ai construite depuis zéro. Dessous, elle utilise l'Android Emulator officiel. Les <a href="/licenses.html">mentions de licence</a> nomment cet émulateur et les morceaux du SDK qui vont avec.</p>
     <p>Uniquement Apple Silicon, du M1 au M6, y compris Pro, Max et Ultra. Ça tourne nativement sur Apple Silicon, du M1 au M6 et au-delà. Je l'ai testé sur macOS Tahoe et macOS 27 Golden Gate. Si tu essaies une autre version de macOS, <a href="mailto:siliconplay.app@gmail.com">dis-moi</a> comment ça s'est passé. Je préfère l'entendre que le deviner.</p>
@@ -218,7 +219,7 @@
     <p>Apple Silicon seulement : M1–M6 et plus récents. Ça tourne nativement sur Apple Silicon. Testé pour l'instant sur macOS Tahoe et macOS 27 Golden Gate.</p>
     <p><a class="cta" href="/fr/download/">Télécharger SiliconPlay pour Mac</a></p>
     <p class="more">Encore sur le blog : <a href="/fr/blog/android-emulator-mac-keyboard-mapping/">mappage du clavier et de la manette</a>, <a href="/fr/blog/android-emulator-mac-shortcuts/">raccourcis clavier</a>, et <a href="/fr/blog/android-emulator-mac-m1-m2-m3-m4/">SiliconPlay du M1 au M6 et plus récents</a>. Ou reviens à la <a href="/fr/">page SiliconPlay</a>.</p>
-  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script></aside>
+  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>
   </article>
   <footer>
     <p>SiliconPlay n’est pas affilié à Apple Inc. ni à Google LLC. Android est une marque de Google LLC. Mac, macOS et Metal sont des marques d’Apple Inc.</p>
@@ -227,4 +228,5 @@
 </footer>
 </main>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74ebf9abc28f487282469b38ed706bb4"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/consent.js" defer></script>
 </body></html>

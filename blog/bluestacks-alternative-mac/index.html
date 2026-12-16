@@ -98,13 +98,14 @@
 }
 </script>
 <meta name="google-adsense-account" content="ca-pub-8721719872183277">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8721719872183277" crossorigin="anonymous"></script>
 </head><body class="docpage">
 <div class="wall" aria-hidden="true"></div>
 <main class="doc article">
   <div class="doc-bar"><p class="doc-nav"><a href="/"><img src="/assets/favicon-32.png" width="16" height="16" alt="SiliconPlay icon"> SiliconPlay</a> · <a href="/blog/">Blog</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms/">Terms</a></p><label class="langswitch"><span class="vh">Language</span><select aria-label="Language" onchange="if(this.value)location.href=this.value"><option value="/blog/bluestacks-alternative-mac/" selected>English</option><option value="/pt-br/blog/bluestacks-alternative-mac/">Português</option><option value="/es-mx/blog/bluestacks-alternative-mac/">Español (MX)</option><option value="/es-es/blog/bluestacks-alternative-mac/">Español (ES)</option><option value="/fr/blog/bluestacks-alternative-mac/">Français</option><option value="/de/blog/bluestacks-alternative-mac/">Deutsch</option><option value="/it/blog/bluestacks-alternative-mac/">Italiano</option><option value="/nl/blog/bluestacks-alternative-mac/">Nederlands</option><option value="/pl/blog/bluestacks-alternative-mac/">Polski</option><option value="/ru/blog/bluestacks-alternative-mac/">Русский</option><option value="/uk/blog/bluestacks-alternative-mac/">Українська</option><option value="/tr/blog/bluestacks-alternative-mac/">Türkçe</option><option value="/ar/blog/bluestacks-alternative-mac/">العربية</option><option value="/hi/blog/bluestacks-alternative-mac/">हिन्दी</option><option value="/id/blog/bluestacks-alternative-mac/">Indonesia</option><option value="/th/blog/bluestacks-alternative-mac/">ไทย</option><option value="/vi/blog/bluestacks-alternative-mac/">Tiếng Việt</option><option value="/ja/blog/bluestacks-alternative-mac/">日本語</option><option value="/ko/blog/bluestacks-alternative-mac/">한국어</option><option value="/zh-hans/blog/bluestacks-alternative-mac/">简体中文</option><option value="/zh-hant/blog/bluestacks-alternative-mac/">繁體中文</option></select></label></div>
   <article>
     <h1>Looking for a BlueStacks Alternative on Mac? Try SiliconPlay</h1>
+<p class="xapk-note">Updated 16 December 2026. SiliconPlay 1.1.5 installs .xapk and .apks files in one step: drop the file on the window or use Install APK. It copies OBB data with the app. A sentence below that still says those formats are refused describes version 1.0.0.</p>
+
     <p class="byline">By Ryan Gibo · <time datetime="2026-10-26">26 October 2026</time> · Updated <time datetime="2026-11-03">3 November 2026</time></p>
     <p>BlueStacks Air brought Android gaming to Apple Silicon, and for many people it works well. But it isn’t the only option anymore. <a href="/">SiliconPlay</a> is a free Android emulator made by an independent developer specifically for Apple Silicon Macs, from M1 through M6 chips. Here is an honest look at when it’s a good fit.</p>
 
@@ -153,7 +154,7 @@
       <li><a href="/download/">Download the DMG</a>, drag SiliconPlay to Applications, and open it.</li>
       <li>Let the first run download Android into an SDK folder you choose, or point at an SDK that already has emulator, adb, and sdkmanager. The tablet is Android 16, 1920×1080, 320 dpi, landscape, auto-rotate off.</li>
       <li>If the app says there is no JDK, run <code>brew install openjdk@17</code> and do the package step again. <code>/usr/bin/java</code> on macOS is a stub.</li>
-      <li>Open Play Store on the tablet and sign in. SiliconPlay never sees that password. Or start the instance and press Command-I to import an APK. A drop works too. Split APKs and XAPK archives are not installed by this version.</li>
+      <li>Open Play Store on the tablet and sign in. SiliconPlay never sees that password. Or start the instance and press Command-I to import an APK. A drop works too. Version 1.1.5 installs an .xapk or .apks file when you drop it on the window or choose Install APK, and it copies the OBB data.</li>
       <li>Play with direct touch first. If a preset is offered, it stays off until you accept it. Or apply MMORPG (WASD) and move the buttons onto the art.</li>
     </ol>
     <p>The only performance numbers I will put next to that test are the ones I measured: a MacBook Pro with M3 Max, a demanding 3D game, up to 60 fps, render resolution up to 2560×1440, 7–43 ms from key to game. Results vary by game, Mac, and settings. I have not published a head-to-head against BlueStacks, so this page does not contain one. Anyone who shows you a chart I did not write is not quoting me.</p>
@@ -165,14 +166,15 @@
     <h2>What will disappoint you if you wanted a clone</h2>
     <ul>
       <li>There is no large support team. Mail comes to me. The contact page shows the address as text.</li>
-      <li>Presets exist for some games, including ones such as Genshin Impact, Roblox, Call of Duty Mobile, and Clash of Clans, and they stay off until you accept them. A missing preset means direct touch or the generic WASD layout, not a hidden download.</li>
+      <li>Presets exist for some games, for some games, and they stay off until you accept them. A missing preset means direct touch or the generic WASD layout, not a hidden download.</li>
       <li>Create New Instance is on the main window. That is not the same product as a gaming multi-instance feature with a preset per window. If that workflow is why you stayed with BlueStacks, stay.</li>
       <li>An app with no ARM64 build will not run. Android 16 on this tablet will not execute a package that never shipped an ARM64 library.</li>
     </ul>
     <p>There is no kernel extension to uninstall if you decide it is not for you. Delete the app. The SDK folder remains because it is a download, not a driver. SiliconPlay’s own files are under <code>~/Library/Application Support/SiliconPlay</code>. More of the first-run detail is in <a href="/blog/first-run-android-16-on-mac/">the setup guide</a>.</p>
 
     <p class="more">More from the blog: <a href="/blog/which-macs-run-siliconplay/">which Macs run SiliconPlay</a>, <a href="/blog/first-run-android-16-on-mac/">the first run on Android 16</a>, and <a href="/blog/free-android-emulator-mac-m1-m5-comparison/">SiliconPlay compared with other Mac emulators</a>. Or go back to the <a href="/">SiliconPlay homepage</a>.</p>
-  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script></aside>
+  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>
+  <p class="games-note">SiliconPlay does not distribute these games and does not link to unofficial copies. A preset is only a keyboard layout. Install a game from Google Play when you are allowed to use that account. Game names belong to their owners.</p>
   </article>
   <footer>
     <p>SiliconPlay is not affiliated with Apple Inc. or Google LLC. Android is a trademark of Google LLC. Mac, macOS and Metal are trademarks of Apple Inc. BlueStacks is a trademark of its owner. SiliconPlay is not affiliated with BlueStacks.</p>
@@ -181,4 +183,5 @@
 </footer>
 </main>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74ebf9abc28f487282469b38ed706bb4"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/consent.js" defer></script>
 </body></html>

@@ -2,7 +2,7 @@
 <html lang="en-US"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Install from Google Play or from an APK on SiliconPlay | SiliconPlay</title>
-<meta name="description" content="How to choose the Play tablet or a single APK, and which file shapes version 1.0.0 will not install.">
+<meta name="description" content="How to choose the Play tablet, a single APK, or an .xapk or .apks file in version 1.1.5.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://siliconplay.app/blog/choose-play-store-or-an-apk/">
 <link rel="alternate" hreflang="en-US" href="https://siliconplay.app/blog/choose-play-store-or-an-apk/">
@@ -11,7 +11,7 @@
 <meta property="og:site_name" content="SiliconPlay">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Install from Google Play or from an APK on SiliconPlay">
-<meta property="og:description" content="How to choose the Play tablet or a single APK, and which file shapes version 1.0.0 will not install.">
+<meta property="og:description" content="How to choose the Play tablet, a single APK, or an .xapk or .apks file in version 1.1.5.">
 <meta property="og:url" content="https://siliconplay.app/blog/choose-play-store-or-an-apk/">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://siliconplay.app/assets/og.png">
@@ -23,7 +23,7 @@
 <meta property="article:author" content="Ryan Gibo">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Install from Google Play or from an APK on SiliconPlay">
-<meta name="twitter:description" content="How to choose the Play tablet or a single APK, and which file shapes version 1.0.0 will not install.">
+<meta name="twitter:description" content="How to choose the Play tablet, a single APK, or an .xapk or .apks file in version 1.1.5.">
 <meta name="twitter:image" content="https://siliconplay.app/assets/og.png">
 <meta name="twitter:image:alt" content="SiliconPlay app icon and the words Free Android emulator for Apple Silicon Macs">
 <link rel="alternate" type="application/rss+xml" title="SiliconPlay Blog" href="https://siliconplay.app/blog/feed.xml">
@@ -35,7 +35,7 @@
     "BlogPosting"
   ],
   "headline": "Install from Google Play or from an APK on SiliconPlay",
-  "description": "How to choose the Play tablet or a single APK, and which file shapes version 1.0.0 will not install.",
+  "description": "How to choose the Play tablet, a single APK, or an .xapk or .apks file in version 1.1.5.",
   "datePublished": "2026-11-12",
   "dateModified": "2026-11-12",
   "inLanguage": "en-US",
@@ -89,7 +89,6 @@
 }
 </script>
 <meta name="google-adsense-account" content="ca-pub-8721719872183277">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8721719872183277" crossorigin="anonymous"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -138,8 +137,10 @@
   <div class="doc-bar"><p class="doc-nav"><a href="/"><img src="/assets/favicon-32.png" width="16" height="16" alt="SiliconPlay icon"> SiliconPlay</a> · <a href="/blog/">Blog</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms/">Terms</a></p></div>
   <article>
     <h1>Install from Google Play or from an APK on SiliconPlay</h1>
+<p class="xapk-note">Updated 16 December 2026. SiliconPlay 1.1.5 installs .xapk and .apks files in one step: drop the file on the window or use Install APK. It copies OBB data with the app. A sentence below that still says those formats are refused describes version 1.0.0.</p>
+
     <p class="byline">By <a href="/about/">Ryan Gibo</a> · Updated <time datetime="2026-11-12">12 November 2026</time></p>
-<p>There are two honest ways onto the SiliconPlay tablet: Google Play, on the Play image, or a single APK file. Everything else people try, a split archive, an XAPK, a folder they shared in some other emulator, is a third path this version does not have. This page is how I choose, and what I do when the file I was handed is the wrong shape.</p>
+<p>There are two honest ways onto the SiliconPlay tablet: Google Play, on the Play image, or a single APK file. Version 1.1.5 also installs an .xapk or .apks file from the window. A folder shared from another emulator still does not appear as a disk. This page is how I choose, and what I do when the file I was handed is the wrong shape.</p>
 <p><a href="/">SiliconPlay</a> is the Mac app. Under it is the official Android ARM64 emulator, with the graphics translation libraries rewritten for compatibility and frame rate. The supported Macs are Apple silicon, M1 through M6, including Pro, Max, and Ultra. It is not compatible with Intel Macs. I have tested it on macOS Tahoe and macOS 27 Golden Gate.</p>
 
 <h2>Use Play when the title is simply on Play</h2>
@@ -167,7 +168,7 @@
 <h2>Do not use this version for these files</h2>
 <ul>
 <li>Split APKs. A base plus config splits is not one file the installer in version 1.0.0 accepts. Installing the base alone is not a workaround I will stand behind.</li>
-<li>XAPK and similar archives. Renaming to <code>.apk</code> does not change the contents. If the title is on Play, use Play. If it is your build, produce one APK from your build system.</li>
+<li>An .xapk or .apks file: drop it on the window or use Install APK. Version 1.1.5 installs the parts and copies OBB data. Renaming the archive to <code>.apk</code> is not required. If the title is on Play, use Play.</li>
 <li>A host folder you hoped would appear as storage. It will not. The image does not mount one.</li>
 <li>A package you are trying to install onto the rooted Google APIs tablet while also expecting Play to know about it. Different tablet. The APIs image has no store. Root stays off unless you needed adb root for development.</li>
 </ul>
@@ -188,7 +189,7 @@
 
 <h2>Where the file comes from</h2>
 <p>I am not going to link a pile of APK mirrors. If you do not know who built the file, do not install it. A repackaged game is how accounts get stolen, and it is how you end up debugging someone else’s malware on a tablet that is signed into a Google account you care about. Prefer Play. If the file is your build, you already know where it came from. If a tester handed you a single APK, ask them for the package name and the ABI before you spend an evening on a keymap for a file that cannot run.</p>
-<p>Coming from another emulator does not change this choice. Their installer might have accepted an XAPK. This one does not. Reinstall from Play, or obtain a single ARM64 APK. The move is described in <a href="/blog/moving-from-another-emulator-on-mac/">moving from another emulator</a>.</p>
+<p>Coming from another emulator does not change this choice. Their installer might have accepted an XAPK. Version 1.1.5 does too: drop the .xapk or .apks file, or use Install APK. Reinstall from Play, or obtain a single ARM64 APK. The move is described in <a href="/blog/moving-from-another-emulator-on-mac/">moving from another emulator</a>.</p>
 
 <h2>FAQ</h2>
 <h3>Is Cmd+I safer than Play?</h3>
@@ -201,7 +202,7 @@
 <p>If they are actually different packages, Android will treat them as different apps. If they share a package name, the signature rule above applies. I am not going to guess a specific game’s package name.</p>
 
 <p class="more">Install mechanics: <a href="/blog/install-apk-with-command-i/">Cmd+I, drag and drop, and adb</a>. The tablet you are installing onto: <a href="/blog/what-the-android-16-tablet-includes/">what Android 16 includes here</a>.</p>
-  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script></aside>
+  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>
   </article>
   <footer>
     <p>SiliconPlay is not affiliated with Apple Inc. or Google LLC. Android is a trademark of Google LLC. Mac, macOS and Metal are trademarks of Apple Inc.</p>
@@ -209,4 +210,5 @@
   </footer>
 </main>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74ebf9abc28f487282469b38ed706bb4"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/consent.js" defer></script>
 </body></html>

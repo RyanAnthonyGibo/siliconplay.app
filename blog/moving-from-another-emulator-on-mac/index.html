@@ -89,7 +89,6 @@
 }
 </script>
 <meta name="google-adsense-account" content="ca-pub-8721719872183277">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8721719872183277" crossorigin="anonymous"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -123,7 +122,7 @@
     },
     {
       "@type": "Question",
-      "name": "Do I need a paid plan to finish the move?",
+      "name": "Do I need another download to finish the move?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. SiliconPlay is free. I am not going to describe anyone else’s license on this page. Check the vendor you are leaving if you still have an account with them."
@@ -140,7 +139,7 @@
     <h1>Move from BlueStacks, MuMu, or Android Studio to SiliconPlay</h1>
     <p class="byline">By <a href="/about/">Ryan Gibo</a> · Updated <time datetime="2026-11-12">12 November 2026</time></p>
 <p>Moving to SiliconPlay is mostly a reinstall, not a migration. The other app’s virtual disk is not a file I can mount, and I am not going to pretend a “import your BlueStacks data” button exists in version 1.0.0. What you can bring is the APK you still have, the Google account you can sign in with, and the muscle memory for where the buttons were. What you cannot bring is the other emulator’s system image, its keymap files, or a promise that a game’s local save is sitting in a folder I know the path of.</p>
-<p>I built <a href="/">SiliconPlay</a> because the emulators I was using did not do what I needed. Some of them were close and then kept the useful part behind a paid plan. The app is free. It runs only on Apple silicon, M1 through M6, including Pro, Max, and Ultra. It is not compatible with Intel Macs. I have tested it on macOS Tahoe and macOS 27 Golden Gate. If you are coming from a Windows emulator article, stop there: this is a Mac app for those chips, not a port of a Windows player.</p>
+<p>I built <a href="/">SiliconPlay</a> because the emulators I was using did not do what I needed. Some of them were close and then still did not do the job I wanted. The app is free. It runs only on Apple silicon, M1 through M6, including Pro, Max, and Ultra. It is not compatible with Intel Macs. I have tested it on macOS Tahoe and macOS 27 Golden Gate. If you are coming from a Windows emulator article, stop there: this is a Mac app for those chips, not a port of a Windows player.</p>
 
 <h2>What stays behind</h2>
 <ul>
@@ -148,7 +147,7 @@
 <li>That product’s keymaps. A preset made for a different mapper does not drop onto SiliconPlay’s buttons. You accept a layout here, or you edit one. The generic preset is MMORPG (WASD).</li>
 <li>A shared folder you set up in the other app. This guest does not mount a host directory as a live disk. Files you copy with adb go to <code>/sdcard/SiliconPlay</code>.</li>
 <li>Local saves that lived only inside the old virtual disk, unless the game also saved to a cloud account. I cannot see which of your games do that. Sign in and check before you delete the old app.</li>
-<li>Split APK sets and XAPK archives you were installing over there. Version 1.0.0 does not install those formats.</li>
+<li>Split APK sets and XAPK archives you were installing over there. Version 1.1.5 installs .xapk and .apks.</li>
 </ul>
 
 <h2>A sane order</h2>
@@ -187,11 +186,11 @@
 <p>No. I do not have your old virtual disk, and SiliconPlay does not read it. If you have not deleted the old app yet, open the game there and see whether the save is cloud-side. If you already deleted it, recovery is whatever backup you had, not a feature in this app.</p>
 <h3>The controls feel different.</h3>
 <p>They will, until you place the buttons. Direct touch is the default on purpose. Nothing loads a keymap for you on first run, including a preset the app might offer for a known game. You accept it.</p>
-<h3>Do I need a paid plan to finish the move?</h3>
+<h3>Do I need another download to finish the move?</h3>
 <p>No. SiliconPlay is free. I am not going to describe anyone else’s license on this page. Check the vendor you are leaving if you still have an account with them.</p>
 
 <p class="more">Next: <a href="/blog/android-emulator-mac-m1-m4-setup/">setup</a>, <a href="/blog/choose-play-store-or-an-apk/">Play or an APK</a>, <a href="/compare/">the comparison</a>, <a href="/blog/bluestacks-alternative-mac/">the BlueStacks notes</a>.</p>
-  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script></aside>
+  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>
   </article>
   <footer>
     <p>SiliconPlay is not affiliated with Apple Inc. or Google LLC. Android is a trademark of Google LLC. Mac, macOS and Metal are trademarks of Apple Inc.</p>
@@ -199,4 +198,5 @@
   </footer>
 </main>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74ebf9abc28f487282469b38ed706bb4"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/consent.js" defer></script>
 </body></html>

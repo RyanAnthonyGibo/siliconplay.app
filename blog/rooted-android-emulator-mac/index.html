@@ -95,7 +95,7 @@
       "name": "How do I install an APK?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Start the instance, then drop an APK or press Command-I to import one. You can also install with adb. Split APKs and XAPK archives are not installed by this version. adb copies go to /sdcard/SiliconPlay."
+        "text": "Start the instance, then drop an APK or press Command-I to import one. You can also install with adb. Version 1.1.5 installs an .xapk or .apks file when you drop it on the window or choose Install APK, and it copies the OBB data. adb copies go to /sdcard/SiliconPlay."
       }
     },
     {
@@ -173,7 +173,7 @@
       "@type": "HowToStep",
       "position": 4,
       "name": "Know the limits",
-      "text": "Split APKs and XAPK archives are not installed by this version. The image does not mount a host folder as a live disk."
+      "text": "Version 1.1.5 installs an .xapk or .apks file when you drop it on the window or choose Install APK, and it copies the OBB data. The image does not mount a host folder as a live disk."
     }
   ]
 }
@@ -183,7 +183,6 @@
 <script>try{const t=localStorage.getItem('sp-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="/style.css">
 <meta name="google-adsense-account" content="ca-pub-8721719872183277">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8721719872183277" crossorigin="anonymous"></script>
 </head><body class="docpage">
 <div class="wall" aria-hidden="true"></div>
 <main class="doc article">
@@ -198,11 +197,11 @@
     <p>Google Play shows up after that image is in place. It is not a store I bundled. On the Android home screen, open Play Store and sign in. SiliconPlay never sees that password. If you already have an SDK with emulator, adb, and sdkmanager, you can point the app at that folder instead of downloading a second copy.</p>
     <p>If setup stops because macOS has no JDK, the app says so. <code>/usr/bin/java</code> on macOS is a stub. The message in the app points at <code>brew install openjdk@17</code>, then run the package step again.</p>
     <h2>Install an APK without living in an IDE</h2>
-    <p>Start the instance first. Then drop an <code>.apk</code> file, or press Command-I to import an APK and install it. Split APKs and XAPK archives are not installed by this version, so a bundle that is only those formats will not go on. That is enough for the usual “did my build install and open” check. You do not have to keep Android Studio in front while you tap through the app.</p>
+    <p>Start the instance first. Then drop an <code>.apk</code> file, or press Command-I to import an APK and install it. Version 1.1.5 installs an .xapk or .apks file when you drop it on the window or choose Install APK, and it copies the OBB data. That is enough for the usual “did my build install and open” check. You do not have to keep Android Studio in front while you tap through the app.</p>
     <p>You can also install with adb. Files copied that way go to <code>/sdcard/SiliconPlay</code>. These images do not mount a host folder as a live disk, so do not expect a shared directory to appear inside Android on its own.</p>
     <p>Pro Mode is off until you turn it on. It lives in the toolbar, the View menu, and Settings. On, the main window also shows hardware, keymaps, and diagnostics. Off, the main window stays on Start, Stop, and Create New Instance.</p>
     <h2>Root is optional, and it starts off</h2>
-    <p>Root is optional and off by default. Leave it off for a normal Play tablet. Turn it on only when you need adb root.</p>
+    <p>Root is optional and off by default. Leave it off for a normal Play tablet. Turn it on only when you need adb root for a development test. Root is not a way to cheat in a game, to skip a purchase, or to run a copy you are not allowed to run.</p>
     <p>A rooted tablet uses the Google APIs image, because the Play image refuses adb root. Play Store is not included on that tablet. The APIs image is downloaded the first time you create one. If you need both Play sign-in and root, those are two different tablets, not a switch you can flip on a Play image.</p>
     <p>There is no kernel extension and no background service to uninstall later. Delete the app when you are done with it. SDK files stay in the SDK folder you picked. SiliconPlay’s own files are under <code>~/Library/Application Support/SiliconPlay</code>.</p>
     <h2>Keyboard, if the app you are testing has no keys</h2>
@@ -211,7 +210,7 @@
     <h3>Is root required?</h3>
     <p>No. It is optional and off by default. Root uses the Google APIs image. The Play image refuses adb root, and that rooted tablet does not include Play Store.</p>
     <h3>How do I install an APK?</h3>
-    <p>Start the instance, then drop an APK or press Command-I to import one. You can also install with adb. Split APKs and XAPK archives are not installed by this version. adb copies go to /sdcard/SiliconPlay.</p>
+    <p>Start the instance, then drop an APK or press Command-I to import one. You can also install with adb. Version 1.1.5 installs an .xapk or .apks file when you drop it on the window or choose Install APK, and it copies the OBB data. adb copies go to /sdcard/SiliconPlay.</p>
     <h3>Do I need Android Studio open?</h3>
     <p>No. You can install an APK and try it without a full IDE in the way. The app downloads the official emulator and the Play arm64 image, or uses an SDK you already have.</p>
     <h3>Which Macs and which macOS?</h3>
@@ -220,11 +219,11 @@
     <p class="more">More from the blog: <a href="/blog/root-versus-play-store-image/">optional root versus the Play image</a>, <a href="/blog/test-a-build-without-android-studio/">testing a build without Android Studio</a>, and <a href="/blog/pro-mode-sdk-folder-and-app-files/">Pro Mode, the SDK folder, and leftover files</a>. Or go back to the <a href="/">SiliconPlay homepage</a>.</p>
   <h2>A developer pass that does not pretend root is the product</h2>
 <p>Most of the mail that arrives with “rooted emulator” in the subject does not need root. It needs a running ARM64 tablet, a single APK, and adb from the SDK folder SiliconPlay is using. Root is the smaller case. It stays off until you turn it on, and turning it on means a second instance. The Play image refuses adb root. The Google APIs image can be rooted, and it does not include Play Store. If your test needs Play services, it belongs on the Play tablet, unrooted. If your test needs <code>adb root</code>, it belongs on the APIs tablet, and you do not get the store there. I will not tell you to staple them together.</p>
-<p>The install loop on either tablet is the same shape. Start the instance you mean. Confirm <code>adb devices</code> with the adb inside that SDK, especially if Android Studio’s emulator is also running. Then Cmd+I, or drop the <code>.apk</code>, or <code>adb install -r</code> for a build you are replacing. Cmd+I is Command-I in the menu, and it is the shortcut I want in muscle memory because it does not depend on PATH. Files that are not packages, copied with adb, go to <code>/sdcard/SiliconPlay</code>. The guest does not mount a host folder. Split APKs and XAPK archives stop at the door.</p>
+<p>The install loop on either tablet is the same shape. Start the instance you mean. Confirm <code>adb devices</code> with the adb inside that SDK, especially if Android Studio’s emulator is also running. Then Cmd+I, or drop the <code>.apk</code>, or <code>adb install -r</code> for a build you are replacing. Cmd+I is Command-I in the menu, and it is the shortcut I want in muscle memory because it does not depend on PATH. Files that are not packages, copied with adb, go to <code>/sdcard/SiliconPlay</code>. The guest does not mount a host folder. Version 1.1.5 installs .xapk and .apks files.</p>
 <p>Pro Mode is how you look at hardware, keymaps, and diagnostics without turning it into a second IDE. It is off by default. The switch is in the toolbar, the View menu, and Settings. You do not need it to install or to play. You need it when the main window’s Start, Stop, and Create New Instance are not enough to see what you started. It is not a logcat view. <code>adb logcat</code> is still adb. I am not wrapping Studio’s debugger. If you need breakpoints, use Studio against an emulator it launched, and read <a href="/blog/siliconplay-next-to-android-studio/">using both on one Mac</a> so you do not install into the wrong device.</p>
 <p>Root does not make games faster, and it does not make a missing ARM64 library appear. It does not modify the game. Follow the game’s terms if the account matters. SiliconPlay is not compatible with Intel Macs. Supported chips are M1 through M6, including Pro, Max, and Ultra, and the rooted tablet is the same kind of ARM64 guest on each of them. I have tested the app on macOS Tahoe and macOS 27 Golden Gate. Other versions: tell me, do not wait for a separate rooted build. There is not one.</p>
 <p>If you only wanted to know whether an APK opens, stay on the Play image, leave root off, and use the checklist in <a href="/blog/fixing-common-siliconplay-problems/">common problems</a>. The image split itself is <a href="/blog/root-versus-play-store-image/">root versus the Play image</a>.</p>
-  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script></aside>
+  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>
   </article>
   <footer>
     <p>SiliconPlay is not affiliated with Apple Inc. or Google LLC. Android is a trademark of Google LLC. Mac, macOS and Metal are trademarks of Apple Inc.</p>
@@ -233,4 +232,5 @@
 </footer>
 </main>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74ebf9abc28f487282469b38ed706bb4"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/consent.js" defer></script>
 </body></html>
