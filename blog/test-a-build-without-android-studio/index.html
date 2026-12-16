@@ -64,13 +64,14 @@
 }
 </script>
 <meta name="google-adsense-account" content="ca-pub-8721719872183277">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8721719872183277" crossorigin="anonymous"></script>
 </head><body class="docpage">
 <div class="wall" aria-hidden="true"></div>
 <main class="doc article">
   <div class="doc-bar"><p class="doc-nav"><a href="/"><img src="/assets/favicon-32.png" width="16" height="16" alt="SiliconPlay icon"> SiliconPlay</a> · <a href="/blog/">Blog</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms/">Terms</a></p></div>
   <article>
     <h1>Test an APK on Apple silicon without keeping Android Studio open</h1>
+<p class="xapk-note">Updated 16 December 2026. SiliconPlay 1.1.5 installs .xapk and .apks files in one step: drop the file on the window or use Install APK. It copies OBB data with the app. A sentence below that still says those formats are refused describes version 1.0.0.</p>
+
     <p class="byline">By Ryan Gibo · <time datetime="2026-11-03">3 November 2026</time></p>
 <p>Android Studio is the right place to edit a project. It is a lot of window for the question “did this APK install and open.” <a href="/">SiliconPlay</a> is a Mac app in front of a real ARM64 Android 16 tablet, using Google’s official Android Emulator underneath. I wrote the Mac app from scratch. You can install a build and tap through it without keeping the IDE in front. This page is that loop, including the places it honestly stops.</p>
 
@@ -87,7 +88,7 @@
       <li>Open the app on the tablet with direct touch. The pointer is a finger. You do not need a keymap to tap through a UI you built.</li>
       <li>When you have a new build, install it again the same way. Stop the instance only when you are done, not between two installs, unless the new package needs a clean process you have decided to restart.</li>
     </ol>
-    <p>Split APKs and XAPK archives are not installed by this version. If your Gradle task only emits splits, produce a single APK for this loop or install another way. I am not documenting a flag I have not shipped. The image also does not mount the project directory as a live disk. adb, Command-I, or a drop are how the file moves.</p>
+    <p>Version 1.1.5 installs an .xapk or .apks file when you drop it on the window or choose Install APK, and it copies the OBB data. If your Gradle task only emits splits, produce a single APK for this loop or install another way. I am not documenting a flag I have not shipped. The image also does not mount the project directory as a live disk. adb, Command-I, or a drop are how the file moves.</p>
     <p>An APK with no ARM64 build will not run. The tablet is arm64, on the Mac’s ARM cores, through Apple’s Hypervisor framework. Most current apps include an ARM64 build. A build you configured for something else will not start native code here. <a href="/blog/apks-that-do-not-install-or-open/">Why an APK does not open</a> separates that from a bad install.</p>
 
     <h2>When the thing you are testing is a game</h2>
@@ -118,7 +119,7 @@
 
     <p><a class="cta" href="/download/">Download SiliconPlay for Mac</a></p>
     <p class="more">More from the blog: <a href="/blog/install-apk-with-command-i/">installing an APK with Command-I</a>, <a href="/blog/apks-that-do-not-install-or-open/">why an APK does not install or open</a>, and <a href="/blog/pro-mode-sdk-folder-and-app-files/">Pro Mode, the SDK folder, and leftover files</a>. Or go back to the <a href="/">SiliconPlay homepage</a>.</p>
-  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script></aside>
+  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>
   </article>
   <footer>
     <p>SiliconPlay is not affiliated with Apple Inc. or Google LLC. Android is a trademark of Google LLC. Mac, macOS and Metal are trademarks of Apple Inc.</p>
@@ -126,4 +127,5 @@
   </footer>
 </main>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74ebf9abc28f487282469b38ed706bb4"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/consent.js" defer></script>
 </body></html>

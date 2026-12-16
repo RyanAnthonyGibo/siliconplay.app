@@ -98,7 +98,6 @@
 }
 </script>
 <meta name="google-adsense-account" content="ca-pub-8721719872183277">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8721719872183277" crossorigin="anonymous"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -197,7 +196,7 @@
       <li>Drop an <code>.apk</code> on the running instance.</li>
       <li>Use adb. Copies go to <code>/sdcard/SiliconPlay</code>.</li>
     </ol>
-    <p>Split APKs and XAPK archives are not installed by this version, on an M1 or an M6. An app with no ARM64 build will not run on any of them. Most current apps include an ARM64 build. The image does not mount a host folder as a live disk, so a Finder directory will not appear inside Android by itself.</p>
+    <p>Version 1.1.5 installs an .xapk or .apks file on an M1 or an M6. An app with no ARM64 build will not run on any of them. Most current apps include an ARM64 build. The image does not mount a host folder as a live disk, so a Finder directory will not appear inside Android by itself.</p>
 
     <h2>Keys, if the game expects a finger</h2>
     <p>Direct touch is the default. The pointer is a finger. A community preset for a known game stays off until you accept it. You can apply the generic MMORPG (WASD) layout yourself and move the buttons. Click the Android image so the keyboard goes to the keymap. A focused text field switches the toolbar to Typing. F12 or Command-K toggles Typing and Game keys. Command-Shift-G shows or hides the overlay. F10 returns to direct touch. Shift-Escape releases every virtual finger. Escape leaves fullscreen, and outside fullscreen it is Android Back while the display is focused.</p>
@@ -209,14 +208,14 @@
     <h2>When something fails, check the chip last</h2>
     <ul>
       <li>The download of the system image did not finish. Run first run again. The steps are in <a href="/blog/first-run-android-16-on-mac/">how Android 16 is set up</a>.</li>
-      <li>The package is an XAPK, a split set, or has no ARM64 build. The chip will not fix that.</li>
+      <li>A package with no ARM64 build will not run, and the chip will not fix that. An .xapk or .apks file is separate: version 1.1.5 installs it.</li>
       <li>The keyboard is in Typing, or no keymap was accepted. That feels like a slow Mac and is not one.</li>
       <li>The game’s own graphics preset is too high for the headroom you have. Lower it. I do not have a hidden SiliconPlay frame-rate switch to offer you.</li>
     </ul>
     <p>Delete the app and it is gone. The SDK folder you picked remains until you delete that folder. SiliconPlay’s own files are under <code>~/Library/Application Support/SiliconPlay</code>. I build this on my own. A note that names the chip, the macOS version, and the game is the useful kind. The contact page is <a href="/contact/">here</a>.</p>
 
     <p class="more">More from the blog: <a href="/blog/which-macs-run-siliconplay/">which Macs run SiliconPlay</a>, <a href="/blog/first-run-android-16-on-mac/">the first run on Android 16</a>, and <a href="/blog/android-emulator-mac-m1-m4-setup/">step-by-step setup on a Mac M1 or M4</a>. Or go back to the <a href="/">SiliconPlay homepage</a>.</p>
-  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script></aside>
+  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>
   </article>
   <footer>
     <p>SiliconPlay is not affiliated with Apple Inc. or Google LLC. Android is a trademark of Google LLC. Mac, macOS and Metal are trademarks of Apple Inc.</p>
@@ -225,4 +224,5 @@
 </footer>
 </main>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74ebf9abc28f487282469b38ed706bb4"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/consent.js" defer></script>
 </body></html>

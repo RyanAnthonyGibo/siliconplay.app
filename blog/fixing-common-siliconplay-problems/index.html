@@ -89,7 +89,6 @@
 }
 </script>
 <meta name="google-adsense-account" content="ca-pub-8721719872183277">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8721719872183277" crossorigin="anonymous"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -138,6 +137,8 @@
   <div class="doc-bar"><p class="doc-nav"><a href="/"><img src="/assets/favicon-32.png" width="16" height="16" alt="SiliconPlay icon"> SiliconPlay</a> · <a href="/blog/">Blog</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms/">Terms</a></p></div>
   <article>
     <h1>Fix the usual SiliconPlay problems, in the order I would check them</h1>
+<p class="xapk-note">Updated 16 December 2026. SiliconPlay 1.1.5 installs .xapk and .apks files in one step: drop the file on the window or use Install APK. It copies OBB data with the app. A sentence below that still says those formats are refused describes version 1.0.0.</p>
+
     <p class="byline">By <a href="/about/">Ryan Gibo</a> · Updated <time datetime="2026-11-12">12 November 2026</time></p>
 <p>When SiliconPlay misbehaves, the useful move is to name the failure before you change three things at once. Version 1.0.0 fails in a few repeatable ways. This is the order I check them in, on the app I build. It is not a list of every Android bug, and it is not a promise that your game is well built.</p>
 <p><a href="/">SiliconPlay</a> runs on Apple silicon from M1 through M6, including Pro, Max, and Ultra. It is not compatible with Intel Macs. I have tested it on macOS Tahoe and macOS 27 Golden Gate. If you are on another macOS version, the checks below still apply, and I want the report afterward at siliconplay.app@gmail.com.</p>
@@ -157,7 +158,7 @@
 <p>If you have two instances, the install goes to one of them. The Play tablet and a rooted APIs tablet are different. Play Store exists on the Play image. adb root does not. The APIs image is the one that can be rooted, and it does not include the store. Installing “the game” onto the rooted tablet and then looking for it in Play is a category error. See <a href="/blog/root-versus-play-store-image/">why they are two tablets</a>.</p>
 
 <h2>4. The package itself cannot be installed</h2>
-<p>Version 1.0.0 installs a single APK. It does not install split APKs, and it does not install XAPK archives. Renaming an XAPK to <code>.apk</code> does not make it one. A package with no ARM64 library will not run. That is true on an M1 and on an M6. Most current apps ship an ARM64 build. Older games sometimes do not.</p>
+<p>Version 1.0.0 installs a single APK. Version 1.1.5 installs .xapk and .apks files. Renaming an XAPK to <code>.apk</code> does not make it one. A package with no ARM64 library will not run. That is true on an M1 and on an M6. Most current apps ship an ARM64 build. Older games sometimes do not.</p>
 <p>If the file never reached the tablet, adb was pointed at a different device, or the instance was stopped. Files copied with adb land in <code>/sdcard/SiliconPlay</code>. The guest does not mount a Mac folder as a live disk. The detail is in <a href="/blog/apks-that-do-not-install-or-open/">why an APK does not install or open</a> and in <a href="/blog/adb-on-siliconplay/">using adb</a>.</p>
 
 <h2>5. The picture is wrong</h2>
@@ -202,7 +203,7 @@
 <p>Shift-Escape releases every virtual finger. Then click the image and see whether game keys or direct touch is what that screen wants.</p>
 
 <p class="more">Start from the matching deep dive: <a href="/blog/first-run-android-16-on-mac/">first run</a>, <a href="/blog/install-apk-with-command-i/">Cmd+I</a>, <a href="/blog/when-keys-go-to-the-wrong-place/">keys</a>, <a href="/blog/report-a-siliconplay-bug/">what to put in a bug report</a>.</p>
-  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script></aside>
+  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>
   </article>
   <footer>
     <p>SiliconPlay is not affiliated with Apple Inc. or Google LLC. Android is a trademark of Google LLC. Mac, macOS and Metal are trademarks of Apple Inc.</p>
@@ -210,4 +211,5 @@
   </footer>
 </main>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74ebf9abc28f487282469b38ed706bb4"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/consent.js" defer></script>
 </body></html>

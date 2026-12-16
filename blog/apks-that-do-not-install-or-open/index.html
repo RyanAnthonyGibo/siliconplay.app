@@ -2,7 +2,7 @@
 <html lang="en-US"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>APKs that do not install or open on SiliconPlay</title>
-<meta name="description" content="Split APKs, XAPK archives, and packages with no ARM64 build will not run on the SiliconPlay tablet. How to tell those cases apart.">
+<meta name="description" content="Why a package fails on the SiliconPlay tablet: the wrong instance, a missing ARM64 build, or a file that never arrived. Version 1.1.5 does install .xapk and .apks.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://siliconplay.app/blog/apks-that-do-not-install-or-open/">
 <link rel="alternate" hreflang="en-US" href="https://siliconplay.app/blog/apks-that-do-not-install-or-open/">
@@ -11,7 +11,7 @@
 <meta property="og:site_name" content="SiliconPlay">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="APKs that do not install or open on SiliconPlay">
-<meta property="og:description" content="Split APKs, XAPK archives, and packages with no ARM64 build will not run on the SiliconPlay tablet. How to tell those cases apart.">
+<meta property="og:description" content="Why a package fails on the SiliconPlay tablet: the wrong instance, a missing ARM64 build, or a file that never arrived. Version 1.1.5 does install .xapk and .apks.">
 <meta property="og:url" content="https://siliconplay.app/blog/apks-that-do-not-install-or-open/">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://siliconplay.app/assets/og.png">
@@ -23,7 +23,7 @@
 <meta property="article:author" content="Ryan Gibo">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="APKs that do not install or open on SiliconPlay">
-<meta name="twitter:description" content="Split APKs, XAPK archives, and packages with no ARM64 build will not run on the SiliconPlay tablet. How to tell those cases apart.">
+<meta name="twitter:description" content="Why a package fails on the SiliconPlay tablet: the wrong instance, a missing ARM64 build, or a file that never arrived. Version 1.1.5 does install .xapk and .apks.">
 <meta name="twitter:image" content="https://siliconplay.app/assets/og.png">
 <meta name="twitter:image:alt" content="SiliconPlay app icon and the words Free Android emulator for Apple Silicon Macs">
 <link rel="alternate" type="application/rss+xml" title="SiliconPlay Blog" href="https://siliconplay.app/blog/feed.xml">
@@ -32,7 +32,7 @@
   "@context": "https://schema.org",
   "@type": ["Article", "BlogPosting"],
   "headline": "Why an APK does not install or open on SiliconPlay",
-  "description": "Split APKs, XAPK archives, and packages with no ARM64 build will not run on the SiliconPlay tablet. How to tell those cases apart.",
+  "description": "Why a package fails on the SiliconPlay tablet: the wrong instance, a missing ARM64 build, or a file that never arrived. Version 1.1.5 does install .xapk and .apks.",
   "datePublished": "2026-11-03",
   "dateModified": "2026-11-03",
   "inLanguage": "en-US",
@@ -64,23 +64,24 @@
 }
 </script>
 <meta name="google-adsense-account" content="ca-pub-8721719872183277">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8721719872183277" crossorigin="anonymous"></script>
 </head><body class="docpage">
 <div class="wall" aria-hidden="true"></div>
 <main class="doc article">
   <div class="doc-bar"><p class="doc-nav"><a href="/"><img src="/assets/favicon-32.png" width="16" height="16" alt="SiliconPlay icon"> SiliconPlay</a> · <a href="/blog/">Blog</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms/">Terms</a></p></div>
   <article>
     <h1>Why an APK does not install or open on SiliconPlay</h1>
+<p class="xapk-note">Updated 16 December 2026. SiliconPlay 1.1.5 installs .xapk and .apks files in one step: drop the file on the window or use Install APK. It copies OBB data with the app. A sentence below that still says those formats are refused describes version 1.0.0.</p>
+
     <p class="byline">By Ryan Gibo · <time datetime="2026-11-03">3 November 2026</time></p>
-<p>An APK that fails on <a href="/">SiliconPlay</a> fails for a small set of reasons I can actually name, and a long tail of reasons that belong to the app you built. This page is the small set. If your case is not in it, I am not going to invent a compatibility layer to cover it. The tablet is ARM64 Android 16. Version 1.0.0 installs a single <code>.apk</code>. That is the shape of the door.</p>
+<p>An APK that fails on <a href="/">SiliconPlay</a> fails for a small set of reasons I can actually name, and a long tail of reasons that belong to the app you built. This page is the small set. If your case is not in it, I am not going to invent a compatibility layer to cover it. The tablet is ARM64 Android 16. Version 1.1.5 installs a single <code>.apk</code>, and it also installs an <code>.xapk</code> or <code>.apks</code> file from the window.</p>
 
     <h2>The instance has to be the one you are watching</h2>
     <p>Start the instance first. Command-I imports an APK into the Android that is running. A drop does the same. adb copies go to <code>/sdcard/SiliconPlay</code> on the device adb is talking to. If Create New Instance has given you two tablets, a successful install on the one you are not looking at looks exactly like a failure. Start the window you are looking at, then install again.</p>
     <p>The Play tablet and the Google APIs tablet are not interchangeable. Play Store exists on the Play image. adb root exists on the APIs image, which has no Play Store. An install can succeed on one and the app can still refuse to run because a library it expected is missing on that image. That is the app’s dependency, not a bug in Command-I. Check the install target before you rebuild.</p>
 
-    <h2>Split APKs and XAPK archives stop at the door</h2>
-    <p>Split APKs and XAPK archives are not installed by this version. The format is the problem, not the chip and not Metal. Dropping an <code>.xapk</code> will not make SiliconPlay unpack it. Pointing adb at a directory of splits will not make this version assemble them. I have not shipped that installer, so I will not write the steps for a tool I do not have.</p>
-    <p>What you can do is get a single <code>.apk</code> that contains the ARM64 build, or install from the Play Store on the Play image and let Play choose the variant it is willing to serve this tablet. If the only artifact your build system emits is a split set, this tablet is the wrong place to test that artifact until you produce a single APK. <a href="/blog/test-a-build-without-android-studio/">Testing a build without Android Studio</a> is the surrounding workflow. It does not remove this limit.</p>
+    <h2>Installing .xapk and .apks</h2>
+    <p>Version 1.1.5 installs an .xapk or .apks file when you drop it on the window or choose Install APK, and it copies the OBB data. A missing ARM64 build is a different problem, and the chip does not fix it. A loose folder of splits handed only to adb is still not that installer.</p>
+    <p>You can also install a single <code>.apk</code> that contains the ARM64 build, or install from the Play Store on the Play image and let Play choose the variant it is willing to serve this tablet. If the only artifact your build system emits is a loose split set, pack an .apks or produce a single APK. <a href="/blog/test-a-build-without-android-studio/">Testing a build without Android Studio</a> is the surrounding workflow.</p>
 
     <h2>No ARM64 build means it will not run</h2>
     <p>Android in SiliconPlay runs on the Mac’s ARM cores through Apple’s Hypervisor framework. The system image is arm64. An app with no ARM build will not run. Most current apps include an ARM64 build, which is why the common case works and the old package does not. This fails the same way on an M1 and on an M6. Buying a newer Mac does not add the missing library.</p>
@@ -115,11 +116,11 @@
       </table>
     </div>
     <p>Save a screenshot is a named action in the Shortcuts list without a key string I can quote. The menu draws the chord. A screenshot of the package failure is the useful thing to attach if you <a href="/contact/">contact me</a>. Tell me whether the file was a single APK, a split set, or an XAPK, and whether the tablet was the Play image or the APIs image. Those two facts sort most of the mail.</p>
-    <p>Supported hardware remains Apple silicon from M1 through M6, tested on macOS Tahoe and macOS 27 Golden Gate. None of those chips install an XAPK in this version. The limit is the installer, and it is the same installer on each of them.</p>
+    <p>Supported hardware remains Apple silicon from M1 through M6, tested on macOS Tahoe and macOS 27 Golden Gate. Version 1.1.5 installs .xapk and .apks on each of those chips. The limit is the installer, and it is the same installer on each of them.</p>
 
     <p><a class="cta" href="/download/">Download SiliconPlay for Mac</a></p>
     <p class="more">More from the blog: <a href="/blog/install-apk-with-command-i/">installing an APK with Command-I</a>, <a href="/blog/test-a-build-without-android-studio/">testing a build without Android Studio</a>, and <a href="/blog/google-play-sign-in-on-the-tablet/">signing in to Google Play on the tablet</a>. Or go back to the <a href="/">SiliconPlay homepage</a>.</p>
-  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script></aside>
+  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>
   </article>
   <footer>
     <p>SiliconPlay is not affiliated with Apple Inc. or Google LLC. Android is a trademark of Google LLC. Mac, macOS and Metal are trademarks of Apple Inc.</p>
@@ -127,4 +128,5 @@
   </footer>
 </main>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74ebf9abc28f487282469b38ed706bb4"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/consent.js" defer></script>
 </body></html>

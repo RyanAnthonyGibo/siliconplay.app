@@ -107,7 +107,6 @@
 }
 </script>
 <meta name="google-adsense-account" content="ca-pub-8721719872183277">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8721719872183277" crossorigin="anonymous"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -156,6 +155,8 @@
   <div class="doc-bar"><p class="doc-nav"><a href="/"><img src="/assets/favicon-32.png" width="16" height="16" alt="SiliconPlay icon"> SiliconPlay</a> · <a href="/blog/">Blog</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms/">Terms</a></p><label class="langswitch"><span class="vh">Language</span><select aria-label="Language" onchange="if(this.value)location.href=this.value"><option value="/blog/android-emulator-mac-m1-m4-setup/" selected>English</option><option value="/pt-br/blog/android-emulator-mac-m1-m4-setup/">Português</option><option value="/es-mx/blog/android-emulator-mac-m1-m4-setup/">Español (MX)</option><option value="/es-es/blog/android-emulator-mac-m1-m4-setup/">Español (ES)</option><option value="/fr/blog/android-emulator-mac-m1-m4-setup/">Français</option><option value="/de/blog/android-emulator-mac-m1-m4-setup/">Deutsch</option><option value="/it/blog/android-emulator-mac-m1-m4-setup/">Italiano</option><option value="/nl/blog/android-emulator-mac-m1-m4-setup/">Nederlands</option><option value="/pl/blog/android-emulator-mac-m1-m4-setup/">Polski</option><option value="/ru/blog/android-emulator-mac-m1-m4-setup/">Русский</option><option value="/uk/blog/android-emulator-mac-m1-m4-setup/">Українська</option><option value="/tr/blog/android-emulator-mac-m1-m4-setup/">Türkçe</option><option value="/ar/blog/android-emulator-mac-m1-m4-setup/">العربية</option><option value="/hi/blog/android-emulator-mac-m1-m4-setup/">हिन्दी</option><option value="/id/blog/android-emulator-mac-m1-m4-setup/">Indonesia</option><option value="/th/blog/android-emulator-mac-m1-m4-setup/">ไทย</option><option value="/vi/blog/android-emulator-mac-m1-m4-setup/">Tiếng Việt</option><option value="/ja/blog/android-emulator-mac-m1-m4-setup/">日本語</option><option value="/ko/blog/android-emulator-mac-m1-m4-setup/">한국어</option><option value="/zh-hans/blog/android-emulator-mac-m1-m4-setup/">简体中文</option><option value="/zh-hant/blog/android-emulator-mac-m1-m4-setup/">繁體中文</option></select></label></div>
   <article>
     <h1>Android emulator on a Mac M1 or M4: step-by-step setup</h1>
+<p class="xapk-note">Updated 16 December 2026. SiliconPlay 1.1.5 installs .xapk and .apks files in one step: drop the file on the window or use Install APK. It copies OBB data with the app. A sentence below that still says those formats are refused describes version 1.0.0.</p>
+
     <p class="byline">By <a href="/about/">Ryan Gibo</a> · <time datetime="2026-10-28">28 October 2026</time> · Updated <time datetime="2026-11-12">12 November 2026</time></p>
     <p>If you searched for “Android emulator Mac M1” or “Android emulator Mac M4”, a lot of what comes up was written before Apple Silicon. This is the short, current version: how to get Android games and apps running on an M-series Mac with <a href="/">SiliconPlay</a>, the app I build for Apple Silicon.</p>
 
@@ -211,7 +212,7 @@
 <p>If setup stops and names a missing JDK, macOS is showing you the stub at <code>/usr/bin/java</code>. The message points at <code>brew install openjdk@17</code>. Install that, then run the package step again. Do not copy a random JDK into the SDK folder. Homebrew is not part of SiliconPlay. The sentence on screen is the one that matches your Mac.</p>
 
 <h2>Install a game only after the home screen is up</h2>
-<p>Cmd+I is the install shortcut, and it is the first one to learn. It imports a single APK into the running instance. Drag and drop is the same install. Neither works on a stopped instance. Split APKs and XAPK archives are not installed by this version. A package with no ARM64 build will not run on any chip in the supported list.</p>
+<p>Cmd+I is the install shortcut, and it is the first one to learn. It imports a single APK into the running instance. Drag and drop is the same install. Neither works on a stopped instance. Version 1.1.5 installs an .xapk or .apks file when you drop it on the window or choose Install APK, and it copies the OBB data. A package with no ARM64 build will not run on any chip in the supported list.</p>
 <p>If the game is on Google Play, sign in on the Play tablet and install it there. The store is part of the Play image, not a store I put in the DMG. The Mac app never sees the password. Do not send the password to me. The rooted alternative is a different tablet: the Play image refuses adb root, so root is a second instance on the Google APIs image, and that image has no Play Store. You do not need it to play. Leave it off unless you are developing. The choice between the store and a file is <a href="/blog/choose-play-store-or-an-apk/">Play or an APK</a>.</p>
 
 <h2>Controls, after the game is actually installed</h2>
@@ -242,9 +243,9 @@
 <li>The keyboard is hitting the Mac because the Android image is not focused.</li>
 </ul>
 <p>Walk <a href="/blog/fixing-common-siliconplay-problems/">the common problems in order</a> before you reinstall the DMG. Reinstalling the app does not repair a bad SDK folder. The SDK folder stays on disk when you delete the app, on purpose. There is no kernel extension to remove.</p>
-<p>I built SiliconPlay because the emulators I tried did not meet what I wanted, and the ones that came closer kept the useful part behind a paid plan. The app is free. The <a href="/about/">about page</a> is who operates it. If a step on this page is wrong for your Mac, I want the macOS version and the chip in the mail.</p>
+<p>I built SiliconPlay because the emulators I tried did not meet what I wanted, and the ones that came closer still did not do the job I wanted. The app is free. The <a href="/about/">about page</a> is who operates it. If a step on this page is wrong for your Mac, I want the macOS version and the chip in the mail.</p>
 <p class="more">More from the blog: <a href="/blog/first-run-android-16-on-mac/">the first run on Android 16</a>, <a href="/blog/which-macs-run-siliconplay/">which Macs run SiliconPlay</a>, and <a href="/blog/install-apk-with-command-i/">installing an APK with Command-I</a>. Or go back to the <a href="/">SiliconPlay homepage</a>.</p>
-  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script></aside>
+  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>
   </article>
   <footer>
     <p>SiliconPlay is not affiliated with Apple Inc. or Google LLC. Android is a trademark of Google LLC. Mac, macOS and Metal are trademarks of Apple Inc.</p>
@@ -253,4 +254,5 @@
 </footer>
 </main>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74ebf9abc28f487282469b38ed706bb4"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/consent.js" defer></script>
 </body></html>

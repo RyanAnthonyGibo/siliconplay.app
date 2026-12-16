@@ -53,15 +53,14 @@
 <script>try{const t=localStorage.getItem('sp-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="/style.css">
 <meta name="google-adsense-account" content="ca-pub-8721719872183277">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8721719872183277" crossorigin="anonymous"></script>
 </head><body class="docpage">
 <div class="wall" aria-hidden="true"></div>
 <main class="doc">
   <div class="doc-bar"><p class="doc-nav"><a href="/"><img src="/assets/favicon-32.png" width="16" height="16" alt="SiliconPlay icon"> SiliconPlay</a> · <a href="/blog/">Blog</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy.html">Privacy</a></p></div>
   <h1>About SiliconPlay</h1>
-  <p class="doc-meta">Who makes the app, and what the app actually is. Updated 12 November 2026.</p>
+  <p class="doc-meta">Who makes the app, and what the app actually is. Updated 16 December 2026.</p>
 
-  <p>SiliconPlay is a free Android emulator for Mac computers with Apple silicon. I made it so a game or an APK can run on the Mac’s own ARM cores, with graphics drawn by Metal, without a kernel extension and without a background service left behind when you quit. The current version is 1.0.0. This page is the plain account of who operates it and what I have and have not tested. The <a href="/blog/">blog</a> is where the step-by-step guides live.</p>
+  <p>SiliconPlay is a free Android emulator for Mac computers with Apple silicon. I made it so a game or an APK can run on the Mac’s own ARM cores, with graphics drawn by Metal, without a kernel extension and without a background service left behind when you quit. The current version is 1.1.5. This page is the plain account of who operates it and what I have and have not tested. The <a href="/blog/">blog</a> is where the step-by-step guides live. <a href="/whats-new/">What’s new</a> is the change list for 1.1.5.</p>
 
   <h2>Who operates it</h2>
   <p>My name is Ryan Anthony Gibo. I build SiliconPlay on my own, in Brazil. The company is 28.148.946 RYAN ANTHONY GIBO - ME, CNPJ 28.148.946/0001-19. That is the same operator named in the <a href="/privacy.html">privacy notice</a>. There is no second brand. The app, the site, and the company name you should use in any notice are SiliconPlay and the legal name above.</p>
@@ -69,7 +68,7 @@
   <p>If you need a person rather than a page, use the <a href="/contact/">contact page</a>. The address is printed there as text: siliconplay.app@gmail.com.</p>
 
   <h2>Why I built it</h2>
-  <p>I wanted Android games on my Mac, and a quick way to try an APK, with controls that made sense at a keyboard. The emulators I tried did not meet that. The ones that came closer kept the part I actually wanted behind a paid plan. SiliconPlay is the app I wrote instead. It is free. It is built on the official Android ARM64 emulator. I rewrote the graphics translation libraries for compatibility and frame rate, and I added on-screen game controls, optional root, and shortcuts for development and for playing. I did not write Android. The <a href="/terms/">terms</a> are the rules for using it. The <a href="/blog/">blog</a> is the long version of how it behaves.</p>
+  <p>I wanted Android games on my Mac, and a quick way to try an APK, with controls that made sense at a keyboard. The emulators I tried did not meet that. SiliconPlay is the app I wrote instead. It is free. It is built on the official Android ARM64 emulator. I rewrote the graphics translation libraries for compatibility and frame rate, and I added on-screen game controls, optional root, and shortcuts for development and for playing. I did not write Android. The <a href="/terms/">terms</a> are the rules for using it. The <a href="/blog/">blog</a> is the long version of how it behaves.</p>
 
   <h2>What the app runs</h2>
   <p>Supported Macs are M1–M6, including Pro, Max, and Ultra. It is not compatible with Intel Macs. I have tested SiliconPlay on macOS Tahoe and macOS 27 Golden Gate. I have not certified other macOS versions. If you try one, I want the report, with the version and the chip, more than I want to guess.</p>
@@ -79,11 +78,11 @@
   <h2>What I left out on purpose</h2>
   <p>There is no kernel extension to approve and no background service to uninstall. Delete the app and the app is gone. The SDK folder stays until you delete it, because that download is Google’s emulator and system image, not a hidden driver. SiliconPlay’s own files are under ~/Library/Application Support/SiliconPlay.</p>
   <p>Root is optional and off by default. The Play image refuses adb root, so a rooted tablet is a second instance on the Google APIs image, and that image does not include Play Store. The app does not modify games. Follow each game’s terms if you sign in with an account you care about.</p>
-  <p>Direct touch is the default. A keymap, including the generic MMORPG (WASD) layout and any community preset the app offers, stays unloaded until you accept it. Command-I imports an APK and installs it. Split APKs and XAPK archives are not installed by this version. A package with no ARM64 build will not run. The system image does not mount a host folder as a live disk.</p>
+  <p>Direct touch is the default. A keymap, including the generic MMORPG (WASD) layout and any preset the app offers, stays unloaded until you accept it. Command-I imports an APK and installs it. Version 1.1.5 also installs an .xapk or .apks file when you drop it on the window or choose Install APK, and it copies the OBB data. A package with no ARM64 build will not run. The system image does not mount a host folder as a live disk. SiliconPlay does not host other people’s games and does not link to unofficial APK archives. Install a store title from Google Play.</p>
   <p>An anonymous usage counter uses TelemetryDeck. It does not include personal data and it does not include advertising identifiers. The privacy notice is the place for that, for the website, and for how ads on this site work. This page is not a second privacy policy.</p>
 
   <h2>How to read the rest of the site</h2>
-  <p>The <a href="/">homepage</a> is the short version and the download. The <a href="/download/">download page</a> starts the DMG. The <a href="/compare/">comparison</a> lines SiliconPlay up with other ways to run Android on a Mac, by the job each one is good at, and it says when I could not confirm a fact. Guides for setup, APK install, input, root, and graphics are on the blog, written from the behavior of version 1.0.0 rather than from other emulators’ manuals. If a chord is not written down, I could not verify it, so it is not on the site.</p>
+  <p>The <a href="/">homepage</a> is the short version and the download. The <a href="/download/">download page</a> starts the DMG. The <a href="/compare/">comparison</a> lines SiliconPlay up with other ways to run Android on a Mac, by the job each one is good at, and it says when I could not confirm a fact. Guides for setup, APK install, input, root, and graphics are on the blog. Where a guide still describes 1.0.0 and <a href="/whats-new/">what’s new</a> disagrees, what’s new wins. If a chord is not written down, I could not verify it, so it is not on the site.</p>
   <p>Translations of older pages exist for readers who want them. English is the version I maintain as the source. If a translation and this page disagree, this page and the English guides win.</p>
   <p>SiliconPlay is not affiliated with Apple Inc. or Google LLC. Android is a trademark of Google LLC. Mac, macOS, and Metal are trademarks of Apple Inc.</p>
   <footer>
@@ -92,4 +91,5 @@
   </footer>
 </main>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74ebf9abc28f487282469b38ed706bb4"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/consent.js" defer></script>
 </body></html>

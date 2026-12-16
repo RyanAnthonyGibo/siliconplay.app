@@ -10,15 +10,15 @@
     },
     {
       "id": "support-monthly",
-      "imageURL": "https://siliconplay.app/ads/support.png",
-      "title": "Support SiliconPlay",
-      "subtitle": "A supporter key removes the banner.",
-      "clickURL": "https://siliconplay.app/#support",
+      "imageURL": "https://siliconplay.app/assets/icon-512.png",
+      "title": "About SiliconPlay",
+      "subtitle": "Who makes the Mac app, and which Macs it runs on.",
+      "clickURL": "https://siliconplay.app/about/",
       "weight": 1
     },
     {
       "id": "siliconplay-mac",
-      "imageURL": "https://siliconplay.app/ads/mac.png",
+      "imageURL": "https://siliconplay.app/assets/icon-512.png",
       "title": "SiliconPlay for Mac",
       "subtitle": "Android games on Apple Silicon.",
       "clickURL": "https://siliconplay.app/",
