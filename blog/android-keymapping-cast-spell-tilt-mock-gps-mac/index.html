@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en-US"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Android Keymapping, Cast Spell, and Mock GPS on Mac</title>
+<meta name="description" content="Cast Spell mouse aim, tilt keys, per-instance mock GPS, and looped macros in SiliconPlay 1.1.6 on Apple Silicon Macs. Cmd+I still installs an APK first.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://siliconplay.app/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/">
+<link rel="alternate" hreflang="en-US" href="https://siliconplay.app/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/">
+<link rel="alternate" hreflang="x-default" href="https://siliconplay.app/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/">
+<link rel="alternate" hreflang="en" href="https://siliconplay.app/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/">
+<meta property="og:site_name" content="SiliconPlay">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Android Keymapping, Cast Spell, and Mock GPS on Mac">
+<meta property="og:description" content="Cast Spell mouse aim, tilt keys, per-instance mock GPS, and looped macros in SiliconPlay 1.1.6 on Apple Silicon Macs. Cmd+I still installs an APK first.">
+<meta property="og:url" content="https://siliconplay.app/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://siliconplay.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SiliconPlay app icon and the words Free Android emulator for Apple Silicon Macs">
+<meta property="article:published_time" content="2026-12-22">
+<meta property="article:modified_time" content="2026-12-22">
+<meta property="article:author" content="Ryan Gibo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Android Keymapping, Cast Spell, and Mock GPS on Mac">
+<meta name="twitter:description" content="Cast Spell mouse aim, tilt keys, per-instance mock GPS, and looped macros in SiliconPlay 1.1.6 on Apple Silicon Macs. Cmd+I still installs an APK first.">
+<meta name="twitter:image" content="https://siliconplay.app/assets/og.png">
+<meta name="twitter:image:alt" content="SiliconPlay app icon and the words Free Android emulator for Apple Silicon Macs">
+<link rel="alternate" type="application/rss+xml" title="SiliconPlay Blog" href="https://siliconplay.app/blog/feed.xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Article",
+    "BlogPosting"
+  ],
+  "headline": "Android keymapping, Cast Spell aim, mock GPS, tilt controls, and looped macros on Mac",
+  "description": "Cast Spell mouse aim, tilt keys, per-instance mock GPS, and looped macros in SiliconPlay 1.1.6 on Apple Silicon Macs. Cmd+I still installs an APK first.",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "inLanguage": "en-US",
+  "author": {
+    "@type": "Person",
+    "name": "Ryan Gibo",
+    "url": "https://siliconplay.app/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "SiliconPlay",
+    "url": "https://siliconplay.app/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://siliconplay.app/assets/icon-512.png"
+    }
+  },
+  "image": "https://siliconplay.app/assets/og.png",
+  "mainEntityOfPage": "https://siliconplay.app/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/",
+  "url": "https://siliconplay.app/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/"
+}
+</script>
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<script>try{const t=localStorage.getItem('sp-theme');if(t)document.documentElement.dataset.theme=t}catch(e){};</script>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "SiliconPlay",
+      "item": "https://siliconplay.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://siliconplay.app/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Android keymapping, Cast Spell aim, mock GPS, tilt controls, and looped macros on Mac",
+      "item": "https://siliconplay.app/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/"
+    }
+  ]
+}
+</script>
+<meta name="google-adsense-account" content="ca-pub-8721719872183277">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://siliconplay.app/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/",
+  "inLanguage": "en-US",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does Cast Spell aim on a Mac Android emulator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hold the Cast Spell key to aim toward the mouse cursor, release the key to cast, and press Esc to cancel. It is meant for MOBA and action games that aim a skill from a finger drag."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can SiliconPlay tilt the Android tablet with keyboard keys?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Tilt keys in 1.1.6 map directly to the emulator accelerometer and gyroscope, so racing and motion games can lean without physically tilting the Mac."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is mock GPS shared across every SiliconPlay instance?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Each instance has its own Mock GPS panel, with latitude, longitude, and quick presets. One tablet can sit on a test coordinate while another stays on a different location."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a SiliconPlay macro loop on a Mac?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Operation Recorder playback in 1.1.6 can loop, with a configurable interval between repeats. Record the taps once, then let the macro play again after the interval you set."
+      }
+    }
+  ]
+}
+</script>
+</head><body class="docpage">
+<div class="wall" aria-hidden="true"></div>
+<main class="doc article">
+  <div class="doc-bar"><p class="doc-nav"><a href="/"><img src="/assets/favicon-32.png" width="16" height="16" alt="SiliconPlay icon"> SiliconPlay</a> · <a href="/blog/">Blog</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms/">Terms</a></p></div>
+  <article>
+    <h1>Android keymapping, Cast Spell aim, mock GPS, tilt controls, and looped macros on Mac</h1>
+    <p class="byline">By <a href="/about/">Ryan Gibo</a> · <time datetime="2026-12-22">22 December 2026</time> · 12 min read</p>
+<p>A keyboard can tap a skill button. That was already true in SiliconPlay. What a lot of Android games actually ask for is harder: aim a spell toward a point, lean a racer, fake a GPS coordinate, or repeat a short sequence without wearing out the same four keys. SiliconPlay 1.1.6 adds those four tools. Cast Spell holds a key to aim toward the mouse cursor, releases to cast, and uses Esc to cancel. Tilt keys drive the emulator accelerometer and gyroscope. Each instance gets a Mock GPS panel with latitude, longitude, and quick presets. Operation Recorder can play a macro in a loop, with an interval you set. This page is how I would use them on an Apple Silicon Mac, without pretending every game on Play will honor every sensor.</p>
+<p>I build <a href="/">SiliconPlay</a> for Apple Silicon Macs from M1 through M6. It is not compatible with Intel Macs. Direct touch is still the default until you accept a keymap. The older mapping notes are <a href="/blog/android-emulator-mac-keyboard-mapping/">keyboard mapping on Mac</a> and <a href="/blog/keymap-layouts-for-different-games/">on-screen controls for different games</a>. The 1.1.6 engine and multi-instance pages are <a href="/blog/siliconplay-1-1-6-android-17-emulator-mac/">the release deep-dive</a> and <a href="/blog/multi-instance-android-emulator-mac/">multiple instances and long recording</a>. The short list is <a href="/whats-new/">what’s new</a>.</p>
+
+    <h2>Install first: Cmd+I, then map</h2>
+    <p>You cannot aim a spell in a game that is not on the tablet. Every shortcut list on this site starts with Cmd+I so the install chord is never buried under combat keys. After the app is installed, click the Android image so keys have a target. A focused text field switches to Typing. F12 or Command-K flips Typing and Game keys. F10 forces direct touch when a menu wants a finger.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>Shortcuts before you bind Cast Spell or a macro</caption>
+        <thead><tr><th>Keys</th><th>Action</th></tr></thead>
+        <tbody>
+          <tr><td>Cmd+I</td><td>Import an APK and install it. The menu shows Command-I.</td></tr>
+          <tr><td>F12, or Command-K</td><td>Typing versus game keys.</td></tr>
+          <tr><td>F10</td><td>Direct touch, for a shop or a map that should not cast.</td></tr>
+          <tr><td>Command-Shift-G</td><td>Show or hide the on-screen game buttons.</td></tr>
+          <tr><td>Esc</td><td>Cancel a Cast Spell aim. Outside that, leave fullscreen, or Android Back while the display is focused.</td></tr>
+          <tr><td>Shift-Escape</td><td>Release every virtual finger if a drag left one down.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The verified list from earlier versions is still <a href="/blog/android-emulator-mac-shortcuts/">Android emulator shortcuts on Mac</a>. 1.1.6 adds Cast Spell, tilt, mock GPS, and looped macros on top of that list. It does not replace Cmd+I.</p>
+
+    <h2>Cast Spell: hold to aim toward the mouse, release to cast, Esc to cancel</h2>
+    <p>MOBA and action games on Android often treat a skill as a drag. You press the skill, slide a finger to aim, and lift to fire. A plain tap keymap can press the button and cannot aim. Cast Spell is the 1.1.6 action for that gesture. Hold the key to aim toward the mouse cursor. Release the key to cast. Press Esc to cancel if you started the aim and do not want the spell to leave.</p>
+    <p>That is a different control from mouse look, and it is different from a held attack. Mouse look moves a camera. Cast Spell aims a skill at the point under the cursor. A held attack keeps a finger down on one button. Cast Spell is a press, an aim that follows the mouse, and a release. If you bind Cast Spell and then never move the mouse, you will cast at wherever the cursor already was. Move the mouse while the key is held. That is the aim.</p>
+    <p>Place the Cast Spell control on the skill button the game actually uses for aimed skills, not on the movement stick. A MOBA usually has several skills. Bind Cast Spell to the ones that show an aim indicator, and leave a normal tap or hold on the ones that fire immediately. Test in a practice mode, not in a ranked match. If the aim indicator appears and the spell flies the wrong way, the control is on the wrong button, or the game wants a drag that starts on the skill and ends on the ground. Move the mouse to the ground point while you hold the key.</p>
+    <p>Esc cancels. Use it when the aim is wrong, when a fight ended, or when you held the key by accident. Shift-Escape still releases every virtual finger if something stuck. After a cancel, click the image again if keys seem dead. Focus notes are in <a href="/blog/when-keys-go-to-the-wrong-place/">when keys go to the wrong place</a>.</p>
+    <p>I am not shipping a preset named for every MOBA. Games move their skill trays between patches. Accept a layout, place Cast Spell on the live HUD, and save it for that game. A keymap downloaded from someone else can put the aim on a chat button. Look at where the control sits before you trust it.</p>
+
+    <h2>Tilt keys for the accelerometer and gyroscope</h2>
+    <p>Racing games and motion games often ask the device to lean. A Mac on a desk does not lean. Tilt keys in 1.1.6 map directly to the emulator’s accelerometer and gyroscope, so a key can stand in for that lean. Hold the tilt key the way you would hold a steer, and the guest sees motion instead of a tap on a fake steering button.</p>
+    <p>This is the right tool when the game reads sensors. It is the wrong tool when the game draws an on-screen wheel and never looks at the gyroscope. If tilt keys do nothing, open the game’s own control settings and see whether it is in touch-steer mode. A keymap cannot force a game to read a sensor the game turned off. If the game is in tilt mode and the car still will not turn, tell me the title. I will not invent a sensitivity slider I have not documented.</p>
+    <p>Bind tilt on keys you can hold, near the movement keys you already use. Do not bind tilt to a key that also types in chat. Switch to Typing with F12 or Command-K before you talk, the same way you already do for WASD. A controller does not get a private gyroscope. If you play with a pad, the on-screen controls still have to sit where the game reads them. Tilt keys are a keyboard path onto the sensors.</p>
+    <p>Motion games that need a flick rather than a lean may still feel better with direct touch. Try tilt first when the game’s help says to tilt the device. Try a mapped swipe when the game wants a finger. I have not published a gyroscope latency number. The 7–43 ms key-to-game range is from a demanding 3D game on an M3 Max, not from a tilt sensor. If a racer feels late, say whether touch steer felt different from the tilt key.</p>
+
+    <h2>Per-instance Mock GPS, with latitude, longitude, and presets</h2>
+    <p>Location apps, delivery tests, and some games ask Android where the device is. A Mac is not walking around a city. SiliconPlay 1.1.6 adds a Mock GPS panel for each instance. You set latitude and longitude, or you pick a quick preset, and that tablet reports the mocked location. The panel is per instance on purpose. One tablet can sit on a test coordinate while another stays somewhere else. Mock GPS on the Play tablet does not move the rooted tablet.</p>
+    <p>Use it for app testing: a maps screen, a region check, a build that should behave differently in another city. Use the presets when you want a known point quickly, then type latitude and longitude when the preset is not the place you need. I am not listing a frozen set of city names here. The presets are in the panel on your copy. If a preset you expected is missing, type the coordinates.</p>
+    <p>Mock GPS is a guest location. It is not a VPN, and it is not a promise that every app will trust a mocked coordinate. Some apps detect mock locations and refuse. Some games treat location as optional flavor. Follow each app’s terms. If an app ignores the mock, that is the app, not a failed keymap. Developers testing a build can keep the APIs tablet for this work and leave the Play tablet alone. Optional root is still a separate instance, described in <a href="/blog/rooted-android-emulator-mac/">the rooted emulator notes</a>.</p>
+    <p>Turn mock GPS off when you are done if the next app should see the default location behavior. A leftover coordinate is a confusing bug report. When you write to me, say whether Mock GPS was on, and which instance you were using.</p>
+
+    <h2>Operation Recorder and macro playback, with loop and interval</h2>
+    <p>Some sessions are the same short sequence: open a menu, tap a reward, close a dialog, wait, repeat. Doing that by hand is how evenings disappear. SiliconPlay 1.1.6’s Operation Recorder captures that sequence and plays it back. Playback can loop, and you set the interval between repeats. Record once. Let the macro run. Stop it when the job is done.</p>
+    <p>The interval is the pause between loops, not a hidden speed hack. Set it long enough for the game to finish the animation the taps started. A loop that fires again while the reward dialog is still opening will miss, then miss again, then look like the recorder is broken. Watch one loop with your hands off the keyboard. If the first playback is wrong, the recording was wrong. Record again on the live HUD, at the window size you will actually use.</p>
+    <p>Macros are for repetitive taps you are allowed to automate. They are not a way around a game’s rules. Follow each game’s terms of service. I will not write a guide for unattended play that a game forbids. For a developer, a looped macro is a way to repeat a UI path while you watch logs. For a player, it is a way to repeat a chore the game already lets you tap. If you are not sure, do not loop it.</p>
+    <p>A macro records operations on the instance you recorded. It will not magically fit a different resolution, a different tablet skin, or a different game. Arrange Windows can shrink a tablet on a laptop display. Record at the size you will play back. If you run several instances, record on the tablet that will play the macro. Multi-instance batch controls are on <a href="/blog/multi-instance-android-emulator-mac/">the multi-instance article</a>.</p>
+    <p>Stop a looping macro before you type a password or open chat. A loop that is still tapping will fight Typing mode. Shift-Escape if a recorded finger stayed down. Then start the next recording only after the guest is idle.</p>
+
+    <h2>Putting the four tools on one game, without mixing them up</h2>
+    <div class="table-wrap">
+      <table>
+        <caption>Which 1.1.6 control to reach for</caption>
+        <thead><tr><th>What the game or app wants</th><th>Use this</th><th>Do not use this</th></tr></thead>
+        <tbody>
+          <tr><td>Aim a skill toward a point, then fire</td><td>Cast Spell: hold to aim at the mouse, release to cast, Esc to cancel</td><td>A plain tap on the skill button, which cannot aim</td></tr>
+          <tr><td>Lean or tilt the device</td><td>Tilt keys mapped to the accelerometer and gyroscope</td><td>WASD, which walks or taps and does not tilt</td></tr>
+          <tr><td>A specific latitude and longitude</td><td>That instance’s Mock GPS panel, with coordinates or a preset</td><td>A second instance’s GPS, which does not move this tablet</td></tr>
+          <tr><td>The same tap sequence, again</td><td>Operation Recorder playback, with loop and interval</td><td>A Cast Spell bind, which aims one skill and does not repeat a menu path</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>A MOBA session might use WASD or a stick to move, Cast Spell on the aimed skills, and direct touch in the shop. A racer might use tilt keys and ignore Cast Spell. A maps test might use Mock GPS and never load a keymap. A chore loop might use a macro and nothing else. Mixing all four onto one layout because they are new is how keys go to the wrong place.</p>
+    <p>Typing still wins in a text field. If Cast Spell fires while you meant to type “escape”, you were in Game keys. F12 or Command-K. The longer explanation of modes is <a href="/blog/typing-game-keys-and-direct-touch/">typing, game keys, and direct touch</a>.</p>
+
+    <h2>A sensible order the first time you use these in 1.1.6</h2>
+    <ol>
+      <li>Install SiliconPlay 1.1.6 from the <a href="/download/">download page</a> if you have not already. Supported Macs are M1–M6.</li>
+      <li>Install the game or app with Cmd+I, drag and drop, or Play. .xapk and .apks still install in one step.</li>
+      <li>Click the Android image. Accept a keymap only after the game is on the HUD you will actually play.</li>
+      <li>Bind Cast Spell on aimed skills. Hold, move the mouse, release. Practice Esc cancel.</li>
+      <li>Bind tilt keys only if the game reads the accelerometer or gyroscope. Switch the game to tilt controls if it has that setting.</li>
+      <li>Open Mock GPS on the instance you are testing. Set coordinates or a preset. Turn it off when the test is over.</li>
+      <li>Record a macro on the live HUD. Play it once. Then enable loop and set an interval the game can keep up with.</li>
+    </ol>
+    <p>If the picture is wrong while you aim, that is graphics, not the keymap. Safe-math and KosmicKrisp are on <a href="/blog/siliconplay-1-1-6-android-17-emulator-mac/">the 1.1.6 engine article</a> and <a href="/blog/vulkan-metal-and-safe-math-shaders/">Vulkan, Metal, and safe-math shaders</a>.</p>
+
+    <h2>FAQ</h2>
+    <h3>How does Cast Spell aim on a Mac Android emulator?</h3>
+    <p>Hold the Cast Spell key to aim toward the mouse cursor, release the key to cast, and press Esc to cancel. It is meant for MOBA and action games that aim a skill from a finger drag.</p>
+    <h3>Can SiliconPlay tilt the Android tablet with keyboard keys?</h3>
+    <p>Yes. Tilt keys in 1.1.6 map directly to the emulator accelerometer and gyroscope, so racing and motion games can lean without physically tilting the Mac.</p>
+    <h3>Is mock GPS shared across every SiliconPlay instance?</h3>
+    <p>No. Each instance has its own Mock GPS panel, with latitude, longitude, and quick presets. One tablet can sit on a test coordinate while another stays on a different location.</p>
+    <h3>Can a SiliconPlay macro loop on a Mac?</h3>
+    <p>Yes. Operation Recorder playback in 1.1.6 can loop, with a configurable interval between repeats. Record the taps once, then let the macro play again after the interval you set.</p>
+
+    <p><a class="cta" href="/download/">Download SiliconPlay for Mac</a></p>
+    <p class="more">More on 1.1.6: <a href="/whats-new/">what’s new</a>, <a href="/blog/siliconplay-1-1-6-android-17-emulator-mac/">Android 17 and emulator 37.3.10</a>, and <a href="/blog/multi-instance-android-emulator-mac/">multiple instances and long recording</a>. Older mapping notes: <a href="/blog/wasd-gamepad-and-on-screen-buttons/">WASD, a gamepad, and the on-screen buttons</a>. Or go back to the <a href="/blog/">blog</a>.</p>
+  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>
+  </article>
+  <footer>
+    <p>SiliconPlay is not affiliated with Apple Inc. or Google LLC. Android is a trademark of Google LLC. Mac, macOS and Metal are trademarks of Apple Inc.</p>
+    <p><a href="/about/">About</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/licenses.html">Licenses &amp; open-source notices</a> · <a href="/contact/">Contact</a> · © 2026 SiliconPlay</p>
+  </footer>
+</main>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74ebf9abc28f487282469b38ed706bb4"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/consent.js" defer></script>
+</body></html>

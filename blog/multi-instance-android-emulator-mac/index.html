@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en-US"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multi-Instance Android Emulator and Recording on Mac</title>
+<meta name="description" content="Run several Android tablets on an Apple Silicon Mac with SiliconPlay 1.1.6: Start All, Arrange Windows, and record gameplay longer than 3 minutes.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://siliconplay.app/blog/multi-instance-android-emulator-mac/">
+<link rel="alternate" hreflang="en-US" href="https://siliconplay.app/blog/multi-instance-android-emulator-mac/">
+<link rel="alternate" hreflang="x-default" href="https://siliconplay.app/blog/multi-instance-android-emulator-mac/">
+<link rel="alternate" hreflang="en" href="https://siliconplay.app/blog/multi-instance-android-emulator-mac/">
+<meta property="og:site_name" content="SiliconPlay">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Multi-Instance Android Emulator and Recording on Mac">
+<meta property="og:description" content="Run several Android tablets on an Apple Silicon Mac with SiliconPlay 1.1.6: Start All, Arrange Windows, and record gameplay longer than 3 minutes.">
+<meta property="og:url" content="https://siliconplay.app/blog/multi-instance-android-emulator-mac/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://siliconplay.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SiliconPlay app icon and the words Free Android emulator for Apple Silicon Macs">
+<meta property="article:published_time" content="2026-12-22">
+<meta property="article:modified_time" content="2026-12-22">
+<meta property="article:author" content="Ryan Gibo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Multi-Instance Android Emulator and Recording on Mac">
+<meta name="twitter:description" content="Run several Android tablets on an Apple Silicon Mac with SiliconPlay 1.1.6: Start All, Arrange Windows, and record gameplay longer than 3 minutes.">
+<meta name="twitter:image" content="https://siliconplay.app/assets/og.png">
+<meta name="twitter:image:alt" content="SiliconPlay app icon and the words Free Android emulator for Apple Silicon Macs">
+<link rel="alternate" type="application/rss+xml" title="SiliconPlay Blog" href="https://siliconplay.app/blog/feed.xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Article",
+    "BlogPosting"
+  ],
+  "headline": "How to run multiple Android instances and record long gameplay on Mac",
+  "description": "Run several Android tablets on an Apple Silicon Mac with SiliconPlay 1.1.6: Start All, Arrange Windows, and record gameplay longer than 3 minutes.",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "inLanguage": "en-US",
+  "author": {
+    "@type": "Person",
+    "name": "Ryan Gibo",
+    "url": "https://siliconplay.app/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "SiliconPlay",
+    "url": "https://siliconplay.app/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://siliconplay.app/assets/icon-512.png"
+    }
+  },
+  "image": "https://siliconplay.app/assets/og.png",
+  "mainEntityOfPage": "https://siliconplay.app/blog/multi-instance-android-emulator-mac/",
+  "url": "https://siliconplay.app/blog/multi-instance-android-emulator-mac/"
+}
+</script>
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<script>try{const t=localStorage.getItem('sp-theme');if(t)document.documentElement.dataset.theme=t}catch(e){};</script>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "SiliconPlay",
+      "item": "https://siliconplay.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://siliconplay.app/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to run multiple Android instances and record long gameplay on Mac",
+      "item": "https://siliconplay.app/blog/multi-instance-android-emulator-mac/"
+    }
+  ]
+}
+</script>
+<meta name="google-adsense-account" content="ca-pub-8721719872183277">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://siliconplay.app/blog/multi-instance-android-emulator-mac/",
+  "inLanguage": "en-US",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I run multiple Android tablets on an Apple Silicon Mac?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Create New Instance is on the SiliconPlay main window. Each instance is a separate Android tablet with its own data. SiliconPlay 1.1.6 adds Start All, Stop All, Mute or Unmute All, and Arrange Windows for those tablets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does Start All wait between launches?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start All uses a configurable stagger delay so several Android boots do not hit the CPU and disk at the same moment. On Apple Silicon that spike is what makes a batch start feel like the Mac froze."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I record Android emulator gameplay longer than 3 minutes on a Mac?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Android screenrecord stops at 180 seconds. SiliconPlay 1.1.6 records seamless segments, joins them automatically into a single playable movie, and also offers unlimited preview recording."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Stop All leave a queued Start All running?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Stop All cancels pending batch starts, then stops the instances that are already running. Use it when you started a batch and changed your mind before every tablet had booted."
+      }
+    }
+  ]
+}
+</script>
+</head><body class="docpage">
+<div class="wall" aria-hidden="true"></div>
+<main class="doc article">
+  <div class="doc-bar"><p class="doc-nav"><a href="/"><img src="/assets/favicon-32.png" width="16" height="16" alt="SiliconPlay icon"> SiliconPlay</a> · <a href="/blog/">Blog</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms/">Terms</a></p></div>
+  <article>
+    <h1>How to run multiple Android instances and record long gameplay on Mac</h1>
+    <p class="byline">By <a href="/about/">Ryan Gibo</a> · <time datetime="2026-12-22">22 December 2026</time> · 11 min read</p>
+<p>One Android tablet is enough until it is not. You want a Play tablet and a rooted tablet. You want two accounts in the same game. You want a clean instance for a test build while the other one stays signed in. SiliconPlay could already create more than one instance. Version 1.1.6 is the release that treats those tablets as a set: Start All with a stagger, Stop All, Mute or Unmute All, and Arrange Windows so the emulator windows tile on the Mac display. The same release also records guest gameplay past Android <code>screenrecord</code>’s built-in 180-second cap, by writing seamless segments and joining them into one playable movie. This page is how I would actually run two to four Android tablets on an Apple Silicon Mac, and how I would capture a session that lasts longer than three minutes.</p>
+<p>I build <a href="/">SiliconPlay</a> for Apple Silicon from M1 through M6. It is not compatible with Intel Macs. The engine notes for this version, including Android Emulator 37.3.10 and optional Android 17, are in <a href="/blog/siliconplay-1-1-6-android-17-emulator-mac/">the 1.1.6 release deep-dive</a>. The short list is on <a href="/whats-new/">what’s new</a>. If you have not installed the app yet, start at the <a href="/download/">download page</a>.</p>
+
+    <h2>What a second instance actually is</h2>
+    <p>Create New Instance is on the main window. A second instance is a second Android, with its own disk, its own installed apps, and its own sign-in. It is not a clone of your phone, and it is not a second window onto the same tablet. Duplicate copies an instance when you want a starting point. After that, the copies diverge as soon as you install or sign in on one of them.</p>
+    <p>Storage is per instance: 16, 32, 64, 128, or 256 GB, default 16 GB, and it can only grow. That matters when you keep four tablets. Four default disks are already a pile. Enlarge only the instance that needs the space. The picker is locked while that instance is running, and the next start after you enlarge storage is a cold boot. Disk notes are in <a href="/blog/disk-space-sdk-folder-and-uninstall/">disk space, the SDK folder, and uninstall</a>.</p>
+    <p>Android 16 stays the default when you create a tablet. Android 17 is optional in 1.1.6 and needs at least 4 GB of RAM. If you are about to boot four Android 17 tablets on a base Mac, stop and read that RAM line before you blame Start All. The image choice is on the release article, not here.</p>
+    <p>Sync input across running instances already existed as a named action. It is for playing or testing the same tap on more than one tablet. It is not a way to merge two Androids, and it is not a substitute for Arrange Windows. Sync sends input. Arrange places the windows.</p>
+
+    <h2>Start All, with a stagger so Apple Silicon is not hit all at once</h2>
+    <p>Starting four emulators by hand is four boots, four disk reads, and four Metal windows coming up together if you click quickly. On Apple Silicon that is a CPU and disk spike, then a fan, then a desktop that feels stuck until the guests settle. Start All exists so you do not have to click each row. The important control is the configurable stagger delay: SiliconPlay waits between launches instead of booting every tablet in the same second.</p>
+    <p>I would set a longer stagger on a base M1 or M2 with 8 GB of unified memory, and a shorter one on a Max or Ultra that has room. I am not going to publish a magic number of seconds. The right delay is the one where the second tablet starts after the first has finished the heavy part of boot, not the one that looks fastest in a screenshot. If the Mac is already busy with a compile or a video export, lengthen the stagger or start fewer instances.</p>
+    <p>Start All starts the instances you have. It does not create them. Make the tablets first, name them so you can tell Play from APIs, then use the batch start. The first boot after a 1.1.6 upgrade refreshes Quick Boot snapshots and takes longer. Do not stack that first refresh with four cold boots and a short stagger. Let one tablet finish, then start the rest.</p>
+
+    <h2>Stop All, Mute All, and Arrange Windows</h2>
+    <p>Stop All does two jobs. It cancels pending batch starts, and it stops the instances that are already running. That cancel matters. If Start All is still waiting on the stagger and you change your mind, Stop All is how you keep the remaining tablets from booting. Closing one window is not the same command. Stopping from the menu syncs the guest and saves that instance’s snapshot, so installed apps and data stay. Give Stop All time to do that for each running tablet. Force-quitting the Mac app in the middle of a batch stop is how snapshots get messy.</p>
+    <p>Mute All and Unmute All are the audio pair. Four Android tablets can each play a game soundtrack, a notification, and a video. Muting them together is faster than hunting the speaker in every window. Unmute All puts sound back when you actually want to hear one of them. Mute is not pause. The guests keep running. If you need the CPU back, stop the instances.</p>
+    <p>Arrange Windows tiles the emulator windows on the Mac display. That is the answer to “how do I arrange Android emulator windows on macOS” without dragging four 1920×1080 panels by hand. After Start All, the windows often land on top of each other. Arrange Windows spreads them so you can see each tablet. On a laptop display, four full-size tablets will be small. That is the display, not a failed tile. An external monitor helps. So does running two instances instead of four when you need to read the picture.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>Batch controls in SiliconPlay 1.1.6</caption>
+        <thead><tr><th>Control</th><th>What it does</th><th>When I use it</th></tr></thead>
+        <tbody>
+          <tr><td>Start All</td><td>Boots the instances with a configurable stagger delay.</td><td>Opening a set of tablets without stacking CPU and disk spikes.</td></tr>
+          <tr><td>Stop All</td><td>Cancels pending batch starts and stops running instances.</td><td>Ending a session, or aborting a Start All that is still waiting.</td></tr>
+          <tr><td>Mute All / Unmute All</td><td>Mutes or restores audio on the running instances together.</td><td>Several games talking at once, or a recording that should not pick up four soundtracks from the room.</td></tr>
+          <tr><td>Arrange Windows</td><td>Tiles the emulator windows on the display.</td><td>After a batch start, or whenever the windows have piled up.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Continuous guest screen recording past three minutes</h2>
+    <p>Android’s own <code>screenrecord</code> tool stops at 180 seconds. That cap is in the guest encoder, not in the Mac. A three-minute clip is enough for a bug report. It is not enough for a dungeon, a ranked match, or a long UI walkthrough. SiliconPlay 1.1.6 records the guest screen continuously by capturing seamless segments and joining them automatically into a single playable movie. You start recording, you play past three minutes, and you get one file instead of a folder of clips you have to stitch yourself.</p>
+    <p>The join is the point. Without it, you would stop at 180 seconds, start another recording, and hope the cut landed between fights. With it, the movie is one timeline. I still would not treat the join as a video editor. Trim in the Mac app you already use if you need a shorter clip. The recorder’s job is to get past the encoder cap without a gap you can see.</p>
+    <p>1.1.6 also offers unlimited preview recording. Preview is for watching the capture as it happens, without the three-minute stop. Use preview when you are checking that the keymap and the picture are what you meant to record. Use the joined movie when you need a file you can keep, send, or upload. A screenshot is still the right tool for a single frame. The older capture notes in <a href="/blog/report-a-siliconplay-bug/">screenshots, screen recording, and a bug report</a> still apply when you write to me: name the Mac, the macOS version, and the game.</p>
+    <p>Recording one instance is the clean case. Recording while four tablets are running is possible and heavier. The encoder, the guests, and the Mac compositor all want the same machine. If the movie stutters, stop the instances you are not recording, mute the others, and record the tablet that matters. A long recording of a stuttering guest is a long recording of a stutter.</p>
+
+    <h2>RAM and CPU when you run 2–4+ instances on M1–M6</h2>
+    <p>I have not published a table that says “an M1 runs N tablets at 60 fps.” That table would be a guess. What I will say is how the machine actually spends itself. Each running instance is a full Android guest: CPU cores, unified memory, GPU time through Metal, and disk for the snapshot and the instance storage. Two tablets are two of those. Four are four. The Mac’s other work still counts.</p>
+    <ul>
+      <li><b>Two instances</b> is the pair I expect most people to run: Play plus rooted APIs, or two game accounts. On M1 through M6 this is the reasonable default if each tablet is doing ordinary work. Lower the game’s graphics on both if the fans come up.</li>
+      <li><b>Three or four instances</b> want more unified memory and a longer Start All stagger. Base chips can do it for lighter apps. Heavy 3D on every tablet at once is how a supported Mac runs out of headroom. Newer chips in the M1–M6 line have more room. That is hardware, not a SiliconPlay tier.</li>
+      <li><b>More than four</b> is a choice you make with the Activity Monitor open. If memory pressure is yellow or red, stop a tablet. Adding instances past the Mac’s memory does not make SiliconPlay faster.</li>
+    </ul>
+    <p>Android 17 needs at least 4 GB of RAM for that guest. Four Android 17 tablets are not four times “a little extra.” They are four guests that each asked for that floor, plus the Mac itself. Stay on Android 16 for a multi-instance game session unless you are testing Android 17 on purpose.</p>
+    <p>CPU follows the same rule. A batch start is the spike. After boot, idle home screens are cheap compared with four 3D games. Mute All does not save CPU. Stopping unused instances does. Arrange Windows does not save CPU either. It only makes the windows usable. If one game is the one you care about, give that tablet the screen and stop the others before you judge frame rate. The only measurement I stand behind is still one demanding 3D game on an M3 Max, in <a href="/blog/game-performance-on-apple-silicon/">game performance on Apple Silicon</a>. Do not paste that number onto four instances.</p>
+    <p>Per-chip expectations without invented fps figures are in <a href="/blog/settings-by-mac-chip-m1-to-m6/">settings by Mac chip</a>. The support list is <a href="/blog/which-macs-run-siliconplay/">which Macs run SiliconPlay</a>.</p>
+
+    <h2>A practical session: four tablets, one recording</h2>
+    <ol>
+      <li>Create or duplicate the instances you need. Name them. Leave Android 16 as the default unless a test asked for Android 17.</li>
+      <li>Set a Start All stagger that lets each boot finish its heavy part before the next one begins. Longer on a base Mac, shorter when the machine is idle and has memory to spare.</li>
+      <li>When the windows are up, use Arrange Windows so you can see each tablet. Mute All if you only need one soundtrack, then unmute the instance you are playing.</li>
+      <li>Start continuous guest recording on the tablet you want to keep. Play past three minutes. Stop recording and wait for the segments to join into one movie.</li>
+      <li>Stop All when you are done. That cancels any start still waiting on the stagger and saves each running instance’s snapshot.</li>
+    </ol>
+    <p>If a key misses during that session, the input notes are <a href="/blog/when-keys-go-to-the-wrong-place/">when keys go to the wrong place</a>. Cast Spell, tilt, mock GPS, and macros are on <a href="/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/">the 1.1.6 keymapping article</a>.</p>
+
+    <h2>Shortcuts, with Cmd+I first</h2>
+    <p>You still install apps into each tablet. The install chord stays first on every list.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>Shortcuts while several instances are open</caption>
+        <thead><tr><th>Keys</th><th>Action</th></tr></thead>
+        <tbody>
+          <tr><td>Cmd+I</td><td>Import an APK into the running instance you are working with. The menu shows Command-I.</td></tr>
+          <tr><td>F12, or Command-K</td><td>Typing versus game keys on the focused tablet.</td></tr>
+          <tr><td>F10</td><td>Direct touch.</td></tr>
+          <tr><td>Command-Shift-G</td><td>Show or hide on-screen buttons.</td></tr>
+          <tr><td>Shift-Escape</td><td>Release every virtual finger.</td></tr>
+          <tr><td>Escape</td><td>Leave fullscreen. Outside fullscreen, Android Back while the display is focused.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Start All, Stop All, Mute All, and Arrange Windows are named actions in 1.1.6. I am not inventing extra chords for them. Read the labels in the app. The verified keyboard list is <a href="/blog/android-emulator-mac-shortcuts/">Android emulator shortcuts on Mac</a>.</p>
+
+    <h2>FAQ</h2>
+    <h3>Can I run multiple Android tablets on an Apple Silicon Mac?</h3>
+    <p>Yes. Create New Instance is on the SiliconPlay main window. Each instance is a separate Android tablet with its own data. SiliconPlay 1.1.6 adds Start All, Stop All, Mute or Unmute All, and Arrange Windows for those tablets.</p>
+    <h3>Why does Start All wait between launches?</h3>
+    <p>Start All uses a configurable stagger delay so several Android boots do not hit the CPU and disk at the same moment. On Apple Silicon that spike is what makes a batch start feel like the Mac froze.</p>
+    <h3>How do I record Android emulator gameplay longer than 3 minutes on a Mac?</h3>
+    <p>Android <code>screenrecord</code> stops at 180 seconds. SiliconPlay 1.1.6 records seamless segments, joins them automatically into a single playable movie, and also offers unlimited preview recording.</p>
+    <h3>Does Stop All leave a queued Start All running?</h3>
+    <p>No. Stop All cancels pending batch starts, then stops the instances that are already running. Use it when you started a batch and changed your mind before every tablet had booted.</p>
+
+    <p><a class="cta" href="/download/">Download SiliconPlay for Mac</a></p>
+    <p class="more">More on 1.1.6: <a href="/whats-new/">what’s new</a>, <a href="/blog/siliconplay-1-1-6-android-17-emulator-mac/">Android 17, emulator 37.3.10, and KosmicKrisp</a>, and <a href="/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/">Cast Spell, tilt, mock GPS, and macros</a>. Older instance notes are in <a href="/blog/what-the-android-16-tablet-includes/">what the Android 16 tablet includes</a>. Or go back to the <a href="/blog/">blog</a>.</p>
+  <aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8721719872183277" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>
+  </article>
+  <footer>
+    <p>SiliconPlay is not affiliated with Apple Inc. or Google LLC. Android is a trademark of Google LLC. Mac, macOS and Metal are trademarks of Apple Inc.</p>
+    <p><a href="/about/">About</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/licenses.html">Licenses &amp; open-source notices</a> · <a href="/contact/">Contact</a> · © 2026 SiliconPlay</p>
+  </footer>
+</main>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74ebf9abc28f487282469b38ed706bb4"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/consent.js" defer></script>
+</body></html>

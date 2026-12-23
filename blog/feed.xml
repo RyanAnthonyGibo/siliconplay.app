@@ -5,8 +5,32 @@
     <link>https://siliconplay.app/blog/</link>
     <description>Articles about SiliconPlay, a free Android emulator for Apple Silicon Macs.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 12 Nov 2026 18:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://siliconplay.app/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SiliconPlay 1.1.6 for Apple Silicon: Android Emulator 37.3.10, KosmicKrisp Vulkan 1.4, and optional Android 17</title>
+      <link>https://siliconplay.app/blog/siliconplay-1-1-6-android-17-emulator-mac/</link>
+      <guid isPermaLink="true">https://siliconplay.app/blog/siliconplay-1-1-6-android-17-emulator-mac/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Ryan Gibo</dc:creator>
+      <description>SiliconPlay 1.1.6 on Apple Silicon Macs: Android Emulator 37.3.10, KosmicKrisp Vulkan 1.4, and optional Android 17 images. Android 16 stays the default.</description>
+    </item>
+    <item>
+      <title>How to run multiple Android instances and record long gameplay on Mac</title>
+      <link>https://siliconplay.app/blog/multi-instance-android-emulator-mac/</link>
+      <guid isPermaLink="true">https://siliconplay.app/blog/multi-instance-android-emulator-mac/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Ryan Gibo</dc:creator>
+      <description>Run several Android tablets on an Apple Silicon Mac with SiliconPlay 1.1.6: Start All, Arrange Windows, and record gameplay longer than 3 minutes.</description>
+    </item>
+    <item>
+      <title>Android keymapping, Cast Spell aim, mock GPS, tilt controls, and looped macros on Mac</title>
+      <link>https://siliconplay.app/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/</link>
+      <guid isPermaLink="true">https://siliconplay.app/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Ryan Gibo</dc:creator>
+      <description>Cast Spell mouse aim, tilt keys, per-instance mock GPS, and looped macros in SiliconPlay 1.1.6 on Apple Silicon Macs. Cmd+I still installs an APK first.</description>
+    </item>
     <item>
       <title>Fix the usual SiliconPlay problems, in the order I would check them</title>
       <link>https://siliconplay.app/blog/fixing-common-siliconplay-problems/</link>
