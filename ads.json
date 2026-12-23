@@ -1,10 +1,10 @@
 {
   "ads": [
     {
-      "id": "siliconplay-1-1-5-update",
+      "id": "siliconplay-1-1-6-update",
       "imageURL": "https://siliconplay.app/assets/icon-512.png",
-      "title": "SiliconPlay was updated to 1.1.5 🙌🏻",
-      "subtitle": "Download the new version: controls fixed after closing the window, plus .xapk install.",
+      "title": "SiliconPlay was updated to 1.1.6 🙌🏻",
+      "subtitle": "Download the new version: emulator 37.3.10, Android 17 images, batch controls, and keymap upgrades.",
       "clickURL": "https://siliconplay.app/whats-new/",
       "weight": 12
     },
