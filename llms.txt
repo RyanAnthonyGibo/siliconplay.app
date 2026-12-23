@@ -18,6 +18,12 @@ Current version: 1.1.6 (22 December 2026). What changed: https://siliconplay.app
 - Licenses: https://siliconplay.app/licenses.html
 - GitHub: https://github.com/RyanAnthonyGibo/siliconplay.app
 
+## Guides added 22 December 2026
+
+- SiliconPlay 1.1.6 for Apple Silicon: Android Emulator 37.3.10, KosmicKrisp Vulkan 1.4, and optional Android 17: https://siliconplay.app/blog/siliconplay-1-1-6-android-17-emulator-mac/
+- How to run multiple Android instances and record long gameplay on Mac: https://siliconplay.app/blog/multi-instance-android-emulator-mac/
+- Android keymapping, Cast Spell aim, mock GPS, tilt controls, and looped macros on Mac: https://siliconplay.app/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/
+
 ## Guides added 12 November 2026
 
 - Fix the usual SiliconPlay problems, in the order I would check them: https://siliconplay.app/blog/fixing-common-siliconplay-problems/

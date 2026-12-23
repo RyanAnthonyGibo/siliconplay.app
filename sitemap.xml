@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://siliconplay.app/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://siliconplay.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://siliconplay.app/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://siliconplay.app/"/>
@@ -387,7 +387,7 @@
   </url>
   <url>
     <loc>https://siliconplay.app/blog/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://siliconplay.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://siliconplay.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://siliconplay.app/blog/"/>
@@ -528,6 +528,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://siliconplay.app/zh-hant/blog/android-emulator-mac-shortcuts/"/>
   </url>
   <url>
+    <loc>https://siliconplay.app/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://siliconplay.app/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://siliconplay.app/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://siliconplay.app/blog/android-keymapping-cast-spell-tilt-mock-gps-mac/"/>
+  </url>
+  <url>
     <loc>https://siliconplay.app/blog/apks-that-do-not-install-or-open/</loc>
     <lastmod>2026-11-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://siliconplay.app/blog/apks-that-do-not-install-or-open/"/>
@@ -659,6 +666,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://siliconplay.app/blog/moving-from-another-emulator-on-mac/"/>
   </url>
   <url>
+    <loc>https://siliconplay.app/blog/multi-instance-android-emulator-mac/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://siliconplay.app/blog/multi-instance-android-emulator-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://siliconplay.app/blog/multi-instance-android-emulator-mac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://siliconplay.app/blog/multi-instance-android-emulator-mac/"/>
+  </url>
+  <url>
     <loc>https://siliconplay.app/blog/mumu-player-alternative-mac/</loc>
     <lastmod>2026-11-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://siliconplay.app/blog/mumu-player-alternative-mac/"/>
@@ -739,6 +753,13 @@
     <xhtml:link rel="alternate" hreflang="en-US" href="https://siliconplay.app/blog/settings-by-mac-chip-m1-to-m6/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://siliconplay.app/blog/settings-by-mac-chip-m1-to-m6/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://siliconplay.app/blog/settings-by-mac-chip-m1-to-m6/"/>
+  </url>
+  <url>
+    <loc>https://siliconplay.app/blog/siliconplay-1-1-6-android-17-emulator-mac/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://siliconplay.app/blog/siliconplay-1-1-6-android-17-emulator-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://siliconplay.app/blog/siliconplay-1-1-6-android-17-emulator-mac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://siliconplay.app/blog/siliconplay-1-1-6-android-17-emulator-mac/"/>
   </url>
   <url>
     <loc>https://siliconplay.app/blog/siliconplay-next-to-android-studio/</loc>
@@ -6841,7 +6862,7 @@
   </url>
   <url>
     <loc>https://siliconplay.app/whats-new/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://siliconplay.app/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://siliconplay.app/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://siliconplay.app/whats-new/"/>

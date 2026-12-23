@@ -65,6 +65,9 @@ EN_ONLY_POSTS = [
     "siliconplay-next-to-android-studio",
     "disk-space-sdk-folder-and-uninstall",
     "report-a-siliconplay-bug",
+    "siliconplay-1-1-6-android-17-emulator-mac",
+    "multi-instance-android-emulator-mac",
+    "android-keymapping-cast-spell-tilt-mock-gps-mac",
 ]
 LONG_POSTS = EN_ONLY_POSTS + [
     "android-emulator-mac-m1-m2-m3-m4",
