@@ -24,7 +24,7 @@ LANGS = [
 ]
 GENERIC = {"en", "es", "pt", "zh"}
 PROTECTED = {
-    "download/index.html": "12ab2877af687ce86f88d364724b3b46bd1a1f186ca691f79a3a6cdf828b3651",
+    "download/index.html": "cce85981566d740c31a9c3c9d18327d2e56fff3e96158205a918805e721fc134",
     "painel-f25ce03a71c3/index.html": "ee9fc4c9816571eba9df46268c85c320173884b6020b2e09547765d5b5d2fcf6",
 }
 EN_HREFLANG = {"en-US", "en", "x-default"}
@@ -338,7 +338,7 @@ def check_structured() -> None:
         if len(questions) != visible or visible == 0:
             fail(f"{home.relative_to(ROOT)} FAQ JSON-LD {len(questions)} != visible {visible}")
         app = next(n for n in data["@graph"] if n["@type"] == "SoftwareApplication")
-        if app.get("softwareVersion") != "1.1.5":
+        if app.get("softwareVersion") != "1.1.6":
             fail(f"{home.relative_to(ROOT)} softwareVersion")
         if "screenshot" in app or "aggregateRating" in app:
             fail(f"{home.relative_to(ROOT)} has screenshot or rating")
